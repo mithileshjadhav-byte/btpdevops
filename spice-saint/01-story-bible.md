@@ -125,6 +125,25 @@ Rohan's soul grew up eating chillies, pepper and masala every day of his life.
 His soul is **Vish-Jayi (विषजयी), "poison-conqueror"**: the burning that kills
 others only makes him stronger. *"Poison for them. For a Mumbai boy, it's breakfast."*
 
+### 3.6 Why the gods need a mortal cook, and why now
+- **The cycle of offering:** an old Vedic idea (also in the Bhagavad Gita, 3.11)
+  is that mortals nourish the devas with offerings and the devas nourish
+  mortals with blessings. Food offered with devotion is the bridge between
+  the worlds.
+- **The Devas' Vow:** after the war of the Samudra Manthan, the devas vowed
+  never to fight directly in Bhuloka. They can only act *through* what mortals
+  offer them.
+- **The broken bridge:** the Rasa-Siddhas were the cooks who made the true
+  offerings. When they were wiped out and spices were banned, the offerings
+  became empty, the gods' blessings faded, and humanity grew weak. That is
+  exactly what Kshudhasura wanted.
+- **Why now:** the seal on Kshudhasura is cracking, and Fort Kesari will fall
+  within a year. Annapurna needs a mortal "hand" to rebuild the bridge.
+- **Why Rohan:** (1) he gave his only meal to a starving stranger while starving
+  himself, a pure act of *annadaan*; (2) he carries Aaji's spice box, filled
+  with fifty years of love; (3) his soul can survive the "poison."
+- In Ep 1 she hints at this in the void: *"They are starving, beta… and so are we."*
+
 ---
 
 ## 4. Anand's Power: The Akshaya System
@@ -149,6 +168,12 @@ It glows, and a panel **only he can see** appears:
   **"beta."** It sounds just like Aaji. *(Finale reveal: Annapurna gave the
   System Aaji's voice. Her love has been guiding him all along.)*
 
+**Running prana total in Season 1** (so the numbers stay consistent):
+Ep 5 Bhola +100 → **100** (chakra 1) · Ep 6 Devika +1,000 → **1,100** (chakra 2) ·
+Ep 9 exiles, 50 × 1 × 2 hunger bonus, +100 → **1,200** · Ep 10 Agni's prasad gift
++500 → **1,700** · Ep 11 300 soldiers × +20 → **7,700** · Ep 12 Commander Rudradev
++10,000 → **17,700** (chakra 3).
+
 **System tabs (they unlock as the story goes on):**
 | Tab | What it does | Unlocks |
 |---|---|---|
@@ -161,8 +186,8 @@ It glows, and a panel **only he can see** appears:
 | **Rasa Sight** | Scan a person or ingredient for prana, rank and needs | Ep 9 |
 
 ### 4.2 FEEDING = RANK (the Annadaan rule)
-> **When someone eats a dish Anand cooked *for the first time*, Anand
-> permanently gains 10% of that person's prana.**
+> **The first time a person ever eats Anand's food, Anand permanently gains
+> 10% of that person's prana.**
 > The person loses nothing. They get the dish's spice boost as well.
 
 **The stronger the person he feeds, the stronger Anand becomes:**
@@ -176,9 +201,11 @@ It glows, and a panel **only he can see** appears:
 | Kshudhasura, Asura of Hunger | beyond measure | the finale |
 
 **Rules (they create tension and story goals):**
-- **First taste only.** Feeding the same dish to the same person again gives just
-  1%. A **new dish** counts as a new first taste, so he must keep learning recipes
-  and finding new and stronger people to feed.
+- **The first meal is the big one.** After a person's first meal, each **new
+  dish** they eat from him gives only **2%** of their prana, and repeating a dish
+  gives **nothing**. So he can't farm one strong friend. He has to **find new and
+  stronger people to feed**, which is what drives him to travel across
+  Pranavarsha. New recipes still matter for the small top-ups and the boosts.
 - **Hunger bonus ×2** when the person is truly starving. Feeding the poor still
   matters.
 - **Sincere intent.** Food cooked for greed, show or manipulation gives nothing:
@@ -235,7 +262,7 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 ### 4.5 How it all fits together
 | Action | Gives | Limit |
 |---|---|---|
-| **Feed people** | Permanent rank (chakras), more from stronger people | First taste only, sincere intent |
+| **Feed people** | Permanent rank (chakras), more from stronger people | 10% on a first meal, 2% per new dish, sincere intent |
 | **Offer prasad to gods** | Abilities, astras, weapons | The deity has to accept |
 | **Eat raw spice** | Temporary combat boosts | Burns; overdosing is dangerous |
 | **Cook for allies** | Team boosts | Spice supply, balance |
@@ -246,7 +273,7 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 | 0 | — | "Khaali" | S1 Ep 3 | Diksha ceremony |
 | 1 | **Muladhara** | Feels prana in ingredients | S1 Ep 5 | Feeds Bhola (+100) |
 | 2 | **Svadhisthana** | Mass cooking for hundreds | S1 Ep 6 | Heals Captain Devika (+1,000) |
-| 3 | **Manipura** | Absorbs demon venom, ignites the Kadchi-Gada | S1 Ep 12 | Feeds 300 soldiers and Devika (10,000) |
+| 3 | **Manipura** | Absorbs demon venom, ignites the Kadchi-Gada | S1 Ep 12 | 300 soldiers (Ep 11), then the first meal of Commander Rudradev (+10,000) |
 | 4 | **Anahata** | Feels the hunger and pain of everyone around him | S2 | Naga queen, Yaksha lords |
 | 5 | **Vishuddha** | Mantra-cooking: his voice blesses food | S3 | Feeding the capital, its generals and nobles |
 | 6 | **Ajna** | Sees the true *rasa* (essence) of all things | S4 | Ancient beings of Himagiri |
@@ -277,6 +304,21 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 - **Design prompt:** `anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin, 2D cel-shaded anime, character model sheet, front view, side view, back view, white background`
 - **Battle form:** `+ glowing blue line across throat, crimson flame fists, glowing chakra lines on arms, giant iron ladle mace, iron wok shield on back`
 
+### The real Anand — the boy whose body Rohan wakes up in
+- Anand didn't die of fever. He was a curious orphan who had **secretly been
+  tasting spices**, keeping a hidden stash under a kitchen floorboard. He
+  discovered something about the Guild's pills, and a Guild agent poisoned him
+  and made it look like fever.
+- **His memories leak into Rohan:** Rohan knows the paths around the fort
+  without knowing why, dreams of Anand and Bhola as children sharing one roti,
+  and in Ep 4 a memory leads him to the hidden chilli stash.
+- **Guilt:** Bhola loves a friend who is gone, and Rohan is wearing his face.
+  Rohan can't bring himself to tell him.
+- **Payoff:** Rohan confesses to Bhola in Season 2, the most emotional scene of
+  that season. Bhola: *"Then you're my brother twice."* In a dream, Anand's
+  spirit thanks Rohan: *"Look after him for me."* The truth about his murder
+  exposes the Guild in Season 3.
+
 ### Devika — heroine · *Affinity: Vayu (Wind), rank 3 at the start*
 - 17, the youngest captain in the Rakshak Order, a lightning-fast spear fighter.
   She's proud and strict, and she believes the law.
@@ -284,6 +326,26 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
   was raised to fear. Her arc is choosing between the law and the truth. In
   Ep 11 she eats his food first, in front of the whole army.
 - **Design prompt:** `anime girl, 17 years old, warrior, fair-brown skin, long black hair in a high braid with gold rings, sharp eyes, crimson and gold armor with lotus motifs, long spear crackling with wind, serious proud expression, 2D cel-shaded anime, character model sheet, white background`
+
+### Commander Rudradev — Devika's father · *Affinity: Prithvi, chakra 4*
+- The stern commander of Fort Kesari. He upholds the spice law and signs
+  Anand's exile.
+- Poisoned by Dhumraksha in Ep 12, he finally accepts the "poison" food from the
+  boy he exiled. His first meal is Anand's +10,000. It's a turning point for
+  Devika, who sees her father choose the truth over the law.
+- **Design prompt:** `anime man, 50s, broad and imposing, brown skin, grey streaked beard, stern eyes, scar across nose, heavy bronze and crimson armor, commander's cape with lotus emblem, 2D cel-shaded anime, character model sheet, white background`
+
+### Tara — exile archer · *Affinity: Akasha (rare: sound, sensing)*
+- 17, grew up in the Poison Fields after her mother was exiled for Vish-Dosh.
+  Sharp-tongued, fierce, and distrusts everyone from the fort.
+- Her arrows **sing** (Akasha sound magic), and she can **hear spice storms**
+  coming. That makes her the team's scout and the only one who can find the
+  hidden paths of Vishvan.
+- She ambushes Anand in Ep 8, thinking he's a Guild spy. Mirchi is her stray, and
+  it switches sides to Anand on the spot (comedy). Over time she becomes a
+  rival-friend and a second female lead next to Devika. She's the voice of the
+  exiles, angry at the world that threw them away.
+- **Design prompt:** `anime girl, 17 years old, dark brown skin, short messy black hair with feathers and beads, sharp amber eyes, patched green and brown hunter clothes, wooden bow with glowing sound-wave runes, quiver of arrows, smirking, 2D cel-shaded anime, character model sheet, white background`
 
 ### Bhola — best friend · *Affinity: Prithvi (Earth)*
 - 19 and huge, Anand's childhood friend at the fort and the only one who weeps
@@ -295,7 +357,7 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 
 ### Mirchi (मिर्ची) — vahana
 - A baby **Yali**, the lion-elephant guardian from South Indian temple art, found
-  in the Poison Fields. It eats only chillies. **The more Anand feeds it, the
+  in the Poison Fields. It was Tara's stray, until it tasted Anand's cooking. It eats only chillies. **The more Anand feeds it, the
   bigger it grows**: mascot, then mount, then giant guardian.
 - **Design prompt:** `cute anime baby yali creature, small lion-like body with tiny elephant trunk, colourful temple-art patterns, big round eyes, red-tipped ears, fluffy mane, mischievous, 2D cel-shaded anime, model sheet, multiple poses, white background`
 
@@ -368,32 +430,33 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 | # | Title (EN / HI) | Story |
 |---|---|---|
 | 1 | Last Order / आख़िरी ऑर्डर | **Mumbai:** Rohan's failing stall, flashbacks of the Aaji he ignored, the white-saree woman he feeds for free, his death saving a boy. **Pranavarsha:** he wakes on a burning funeral pyre and the mourners scream "Pishacha!" The dabba in his hand glows and a golden panel appears that **only he can see**: *AKSHAYA SYSTEM ACTIVATED.* First quest: **"Get off the pyre."** He rolls off into the dirt. **Final shot:** his Status panel. Name: Anand · Prana: 0 · Affinity: ??? · and one tab glowing, locked: 🔒 **Bhog Altar: offer to the gods.** The voice says: *"Welcome, beta."* (This episode only establishes the System.) |
-| 2 | Pranavarsha / प्राणवर्ष | Bhola drags him away, overjoyed. **The world is introduced through Rohan's eyes:** Fort Kesari, the glowing Patala Rift, Rakshak warriors on grey pills, temple towers in the sky. At the **Rang Utsav** festival, clouds of turmeric and chilli colours fly and a guard shouts "Don't let it touch your mouth!" A priest tells the **Halahala legend** (shown in miniature-painting style). System quest: *"Learn about this world."* Rohan stares at the turmeric on his hands: *"Haldi… is poison?!"* |
+| 2 | Pranavarsha / प्राणवर्ष | Bhola drags him away, overjoyed. **The world is introduced through Rohan's eyes:** Fort Kesari, the glowing Patala Rift, Rakshak warriors on grey pills, temple towers in the sky. Strangely, Rohan
+knows his way around the fort: the first **memory leak** from the real Anand. At the **Rang Utsav** festival, clouds of turmeric and chilli colours fly and a guard shouts "Don't let it touch your mouth!" A priest tells the **Halahala legend** (shown in miniature-painting style). System quest: *"Learn about this world."* Rohan stares at the turmeric on his hands: *"Haldi… is poison?!"* |
 | 3 | The Diksha / दीक्षा | The awakening ceremony. Devika's touch makes the stone roar with wind (Vayu), Bhola's makes it quake (Prithvi), and Anand's turns it **black, a blue crack flickers**, then nothing. He's declared **"Khaali"** and mocked. Privately the System flashes: *"Hidden affinity detected: ██████."* Devika: "The frontier has no use for the empty." |
 
 **Arc 2: The Poison Eater (Ep 4–7). The first power-ups, kept secret, ending with his arrest.**
 
 | # | Title | Story |
 |---|---|---|
-| 4 | Halahala / हलाहल | Pishachas ambush a supply run and Bhola is badly hurt. Cornered, Anand eats stolen raw chillies. He burns and screams, the blue line flares on his throat, and **crimson fire bursts from his fists**. He wins. System: *"Vish-Jayi body confirmed. Spice Dabba unlocked."* *"Poison for them… for a Mumbai boy, it's breakfast."* |
+| 4 | Halahala / हलाहल | A memory flash leads Rohan to the real Anand's **hidden chilli stash** under a floorboard. Then pishachas ambush a supply run and Bhola is badly hurt. Cornered, Anand eats the raw chillies. He burns and screams, the blue line flares on his throat, and **crimson fire bursts from his fists**. He wins. System: *"Vish-Jayi body confirmed. Spice Dabba unlocked."* *"Poison for them… for a Mumbai boy, it's breakfast."* |
 | 5 | First Tadka / पहला तड़का | In secret he cooks haldi dal for the injured Bhola. A new tab opens, the **Feeding Log**: *"Bhola · prana 1,000 · first taste · +100."* **First chakra opens.** The Recipe Book opens to a page in **Aaji's handwriting**, and Rohan cries. Anand realises that feeding *strong* people is the way up, but cooking spice means exile. |
 | 6 | Venom / विष | Captain Devika is dying from asura venom. Anand draws the venom into himself and feeds her a golden haldi, kali mirch and hing broth. *"Devika · prana 10,000 · first taste · +1,000."* **Second chakra opens.** Half-conscious, she sees everything. |
-| 7 | Vish-Dosh / विष-दोष | A Rasayana Guild inspector finds traces of spice. Anand is arrested and tried. Devika says nothing, torn between duty and the truth. He's sentenced to **exile in the Poison Fields**. |
+| 7 | Vish-Dosh / विष-दोष | A Rasayana Guild inspector finds traces of spice, and stares at Anand: *"You again? You should be ash."* (He's the one who poisoned the real Anand.) Anand is arrested and tried. Devika says nothing, torn between duty and the truth. **Commander Rudradev**, her father, signs the order: **exile in the Poison Fields**. |
 
 **Arc 3: The Poison Fields (Ep 8–10). The truth about spices, training, the first boon.**
 
 | # | Title | Story |
 |---|---|---|
-| 8 | Vishvan / विषवन | The Poison Fields are breathtaking and deadly. A baby **Yali** that eats chillies, **Mirchi**, saves him and becomes his companion. The blind Rasa-Siddha **Dhanu Baba** rescues them and tells the true legend: *"Poison and nectar are the same drop."* |
-| 9 | The Rasa-Siddha / रस-सिद्ध | Training: the six tastes, the nine spices, real tadka. He finds a hidden village of starving exiles and feeds them all. Their prana is small, but with the hunger bonus the System completes the quest *"Annadaan I"*. **Rewards:** the dabba becomes the never-empty **Akshaya Dabba**, and **Rasa Sight** unlocks. |
+| 8 | Vishvan / विषवन | The Poison Fields are breathtaking and deadly. **Tara**, an exile archer, ambushes him as a "Guild spy," but her chilli-eating Yali cub **Mirchi** sniffs Anand's spice box and switches sides on the spot. The blind Rasa-Siddha **Dhanu Baba** rescues them and tells the true legend: *"Poison and nectar are the same drop."* |
+| 9 | The Rasa-Siddha / रस-सिद्ध | Training: the six tastes, the nine spices, real tadka. Tara's home is a hidden village of starving exiles, and he feeds them all. Tara still doesn't trust him. Their prana is small, but with the hunger bonus the System completes the quest *"Annadaan I"*. **Rewards:** the dabba becomes the never-empty **Akshaya Dabba**, and **Rasa Sight** unlocks. |
 | 10 | Agni's Bhog / अग्नि का भोग | At a ruined Agni shrine the **Bhog Altar finally unlocks**: *"Agni desires: chilli tadka dal, cooked on a flame kept alive for three nights."* His first offering is **rejected** because he cooked it in anger. The second is **accepted**. The prasad gives **Agni-Tadka**, divine fire. Then Bhola stumbles in, wounded: **Dhumraksha's army is attacking Fort Kesari.** |
 
 **Arc 4: The Siege (Ep 11–12). Climax.**
 
 | # | Title | Story |
 |---|---|---|
-| 11 | Return of the Khaali / खाली की वापसी | He returns with the exiles and Mirchi. The fort is falling. He cooks a war curry on the walls, but the soldiers refuse: *"Poison!"* **Devika eats first, in front of everyone.** She blazes with power and the army follows. The Feeding Log floods: *+30 +30 +30…* The tide turns. |
-| 12 | Neel-Rekha / नील-रेखा | Dhumraksha floods the field with prana-rotting venom. Anand absorbs it, and as Devika takes the first bite of a **new** dish he made for her, the counter hits **10,000**. **Third chakra opens** and the Kadchi-Gada ignites. Dhumraksha falls. **Aftermath:** **Kaalnemi** arrives and declares him a *"Vish-Rakshasa"* (poison demon), with a bounty on his head. *"Call it poison. I call it my grandmother's kitchen."* He leaves with Devika, Bhola and Mirchi. **Final shot:** deep in the Rift, a vast eye opens. *"…hungry…"* |
+| 11 | Return of the Khaali / खाली की वापसी | He returns with Tara, the exile archers and Mirchi. The fort is falling. He cooks a war curry on the walls, but the soldiers refuse: *"Poison!"* **Devika eats first, in front of everyone.** She blazes with power and the army follows. The Feeding Log floods: *+30 +30 +30…* The tide turns. |
+| 12 | Neel-Rekha / नील-रेखा | Dhumraksha floods the field with prana-rotting venom and strikes down **Commander Rudradev**. Anand absorbs the venom, kneels by the dying commander who exiled him, and holds out a bowl. Rudradev hesitates, then eats his first meal of "poison": *"Rudradev · prana 100,000 · first meal · +10,000."* **Third chakra opens**, the Kadchi-Gada ignites, and Dhumraksha falls. **Aftermath:** **Kaalnemi** arrives and declares him a *"Vish-Rakshasa"* (poison demon), with a bounty on his head. *"Call it poison. I call it my grandmother's kitchen."* He leaves with Devika, Bhola, Tara and Mirchi. **Final shot:** deep in the Rift, a vast eye opens. *"…hungry…"* **After the credits, Mumbai, years later:** Chintu, now grown up, reopens the old stall. Aaji's photo and Rohan's hang side by side on the pole. He hands a hungry kid a vada pav: *"Eat while it's hot."* |
 
 ### Season 2 — "The Spice Road / मसाला मार्ग" (as fugitives)
 - Hunted by the Guild, the team crosses Pranavarsha for more spices. Each is
@@ -403,6 +466,9 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
   Marusthal (Surya's blessing).
 - In each region the people's fear of "poison" slowly turns into hope.
 - New ally: a Naga warrior. Mirchi grows into a mount. **Fourth chakra.**
+- **Rohan confesses to Bhola** that the real Anand is gone, and Anand's spirit
+  appears in a dream to say goodbye.
+- Devika and Tara clash, the law-follower against the exile, and become close friends.
 
 ### Season 3 — "The Alchemist's War / रसायन युद्ध"
 - In Suvarnapur, Kaalnemi engineers a famine to sell more pills. **Hing** is
@@ -450,6 +516,8 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 - **Recipe card (end of each episode, about 40s):** the episode's real dish,
   with a "traditionally used for" spice fact. Phrase these carefully, never as
   medical claims.
+- **Earth tags:** a short Mumbai scene at the end of some seasons (Chintu
+  and the stall), to keep the emotional link to Earth alive.
 - **Aaji flashbacks:** short warm memories of Kamla teaching Rohan, which he
   finally understands in Pranavarsha. They carry the emotional core.
 
@@ -460,4 +528,4 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
   striking.** Use them generously.
 - **The mythic legends** in miniature-painting style are cheap (mostly stills
   with camera moves) and look beautiful.
-- **Consistency:** train LoRAs for Anand, Devika, Bhola and Mirchi first.
+- **Consistency:** train LoRAs for Anand, Devika, Bhola, Tara and Mirchi first.

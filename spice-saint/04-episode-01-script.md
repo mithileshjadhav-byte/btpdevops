@@ -1,9 +1,14 @@
 # Episode 1 — "Last Order / आख़िरी ऑर्डर"
 
-**Runtime:** about 10:00 · **Shots:** about 120 + the reusable opening · **Format:** 16:9
+**Runtime:** about 10:00 · **Shots:** about 115 + the reusable opening · **Format:** 16:9
 **Purpose of this episode:** make viewers care about Rohan and Aaji, kill him
 heroically, and reveal **only** that he's in a new world with a secret System.
-No powers yet, no world explanations (those come in Episode 2).
+No powers yet, no world explanations (those come in Episode 2). Two quiet
+seeds are planted: the gods are "starving" too (B14), and the real Anand's
+memories are leaking into Rohan (B35b).
+
+> Shots A6, A9, A17, A22, A30, A36, B2 and B11 were cut to tighten the Mumbai
+> section. The other shot numbers stay the same so references don't break.
 
 ---
 
@@ -93,11 +98,11 @@ No powers yet, no world explanations (those come in Episode 2).
 
 ---
 
-# PART A — MUMBAI (0:50–5:00)
+# PART A — MUMBAI (0:50–4:15)
 
-## A1 · The Failing Stall (0:50–1:45) · *MUMBAI-NOW, evening, light rain*
+## A1 · The Failing Stall (0:50–1:35) · *MUMBAI-NOW, evening, light rain*
 
-**A1 · 5s · Wide**
+**A1 · 4s · Wide**
 - `small vada pav street stall on a busy Dadar corner at dusk, blue tarp roof, hanging lantern, faded hand-painted sign, light rain, people rushing past without stopping`
 - Motion: slow push-in · SFX: rain, traffic, a distant local train
 
@@ -117,9 +122,6 @@ No powers yet, no world explanations (those come in Episode 2).
 - `[ROHAN] forcing a sarcastic smile`
 - **ROHAN** EN: "Charcoal's good for digestion, Pandu bhau." · HI: "कोयला हाज़मे के लिए अच्छा होता है, पांडू भाऊ।"
 
-**A6 · 3s · Medium**
-- `[PANDU] tossing coins on the counter and walking away into the rain, laughing`
-
 **A7 · 5s · Medium, low angle**
 - `[SHETTY] under a black umbrella at the stall, tapping a gold watch, smug, rain, neon light`
 - **SHETTY** EN: "Rent. Three months. By the end of this month, this stall is gone." · HI: "किराया। तीन महीने का। महीने के आख़िर तक ये ठेला ख़ाली।"
@@ -127,11 +129,7 @@ No powers yet, no world explanations (those come in Episode 2).
 **A8 · 3s · Close-up**
 - `[ROHAN] gripping the counter, jaw tight, rain dripping from the tarp`
 
-**A9 · 5s · Wide**
-- `[SHETTY] walking away; [ROHAN] alone at the empty stall; an old faded photo of a smiling old woman taped to the stall pole`
-- Motion: the camera drifts to the photo
-
-**A10 · 6s · ECU**
+**A10 · 5s · ECU**
 - `close-up of an old faded photo taped to a pole: a smiling old Indian woman in a green saree at the same street stall, rain drops on the photo`
 - **ROHAN (V.O.)** EN: "Fifty years, Aaji ran this stall. It took me eight months to kill it." · HI: "पचास साल आजी ने ये ठेला चलाया। मुझे इसे डुबाने में बस आठ महीने लगे।"
 
@@ -139,9 +137,9 @@ No powers yet, no world explanations (those come in Episode 2).
 - `old round steel spice box (masala dabba) closed on a shelf, dusty, a single drop of rain on its lid`
 - Motion: the drop runs down the lid · *transition: a ripple dissolves to the flashback*
 
-## A2 · Flashback: Aaji's Lessons (1:45–2:50) · *FLASHBACK*
+## A2 · Flashback: Aaji's Lessons (1:35–2:30) · *FLASHBACK*
 
-**A12 · 4s · Wide**
+**A12 · 3s · Wide**
 - `same street stall in bright afternoon sun years ago, freshly painted, crowd of happy customers, [AAJI] frying vadas confidently`
 - SFX: lively street, laughter, a warm sizzle
 
@@ -163,11 +161,7 @@ No powers yet, no world explanations (those come in Episode 2).
 - **AAJI** EN: "Spice is poison in a careless hand… and medicine in a loving one." · HI: "लापरवाह हाथ में मसाला ज़हर है… और प्यार भरे हाथ में दवा।"
 - *(This is the series' theme. Hold the shot.)*
 
-**A17 · 4s · Close-up**
-- `[TEEN ROHAN] rolling his eyes and putting earphones back in`
-- **TEEN ROHAN** EN: "Okay, okay, Aaji." · HI: "हाँ, हाँ, आजी।"
-
-**A18 · 4s · Wide** · *FLASHBACK, colder light*
+**A18 · 3s · Wide** · *FLASHBACK, colder light*
 - `dim hospital ward at night, [AAJI] small and frail in a hospital bed, a drip, [ROHAN] (age 23) sitting beside her, the steel spice box on the blanket`
 - SFX: a heart monitor beeping
 
@@ -183,10 +177,7 @@ No powers yet, no world explanations (those come in Episode 2).
 - `heart monitor screen showing a flat line, soft focus` · SFX: a flatline tone that fades into rain
 - **ROHAN (V.O.)** EN: "I never did." · HI: "कभी नहीं सीखा।"
 
-**A22 · 3s · Transition**
-- `rain drops falling on the steel spice box lid` · *a ripple dissolves back to the present*
-
-## A3 · The Last Night (2:50–3:45) · *MUMBAI-NOW, heavier rain*
+## A3 · The Last Night (2:30–3:15) · *MUMBAI-NOW, heavier rain*
 
 **A23 · 5s · Medium**
 - `[ROHAN] taping a handwritten cardboard sign onto the stall, rain getting heavier, dejected` *(sign text added in the edit: "CLOSED / बंद")*
@@ -217,15 +208,12 @@ No powers yet, no world explanations (those come in Episode 2).
 - `[ROHAN] looking at the vada pav in his hand, then at the old woman, hesitating`
 - SFX: another stomach growl
 
-**A30 · 3s · ECU**
-- `[ROHAN]'s eyes flicking to the old faded photo of Aaji on the pole`
-
 **A31 · 5s · Medium**
 - `[ROHAN] standing and holding out the vada pav with both hands to the old woman, gentle smile`
 - **ROHAN** EN: "Eat while it's hot, Amma." · HI: "गरम-गरम खा लो, अम्मा।"
 - *(The first time he says Aaji's line.)*
 
-## A4 · The White Saree Woman (3:45–5:00)
+## A4 · The White Saree Woman (3:15–4:15)
 
 **A32 · 5s · Close-up**
 - `thin wrinkled hands breaking a vada pav, steam rising in golden light, warm glow despite the rain`
@@ -243,9 +231,6 @@ No powers yet, no world explanations (those come in Episode 2).
 - `[WHITE SAREE WOMAN] leaning slightly forward, only her smiling lips visible under the shadow of the saree`
 - **WHITE SAREE WOMAN** EN: "Now let's see what *you* can do." · HI: "अब देखते हैं, *तू* क्या कर सकता है।"
 
-**A36 · 4s · Close-up**
-- `[ROHAN] looking down at the counter, puzzled`
-
 **A37 · 5s · ECU**
 - `a single grain of rice on a wet wooden counter glowing with soft golden light`
 - Motion: a soft golden pulse · SFX: a faint temple bell
@@ -259,24 +244,21 @@ No powers yet, no world explanations (those come in Episode 2).
 - `Mumbai street at night suddenly plunged into darkness, every neon sign and street lamp going out in a wave, heavy rain, only lightning lighting the scene`
 - Motion: the lights go out one by one down the street · SFX: an electrical *thunk*, rain getting louder
 
-**A40 · 6s · Wide, high angle**
+**A40 · 5s · Wide, high angle**
 - `flooded Mumbai street in torrential rain at night, water rising to knee height, people wading, a distant flood siren, lightning`
 - SFX: a flood siren wails
 - **ROHAN** EN: "…Chintu." · HI: "…चिंटू।"
 
-### — MID-ROLL AD BREAK (~5:00) —
+### — MID-ROLL AD BREAK (~4:15) —
 
 ---
 
-# PART B — DEATH AND REBIRTH (5:00–9:00)
+# PART B — DEATH AND REBIRTH (4:15–9:00)
 
-## B1 · The Flood (5:00–6:00) · *MUMBAI-NOW, storm*
+## B1 · The Flood (4:15–5:05) · *MUMBAI-NOW, storm*
 
 **B1 · 4s · Wide**
 - `flooded street intersection at night, knee-deep water, [CHINTU] stranded on a road divider clutching his newspapers, crying`
-
-**B2 · 3s · Medium**
-- `[ROHAN] wading fast through waist-deep flood water, holding the steel spice box against his chest`
 
 **B3 · 4s · Close-up**
 - `a broken electric pole leaning, a snapped power cable sparking violently above flood water, lightning`
@@ -309,26 +291,25 @@ No powers yet, no world explanations (those come in Episode 2).
 - `[ROHAN] underwater, eyes half-closed, peaceful, hair floating, a faint golden glow on his face`
 - **AAJI (V.O., distant, warm)** EN: "Beta…" · HI: "बेटा…"
 
-**B11 · 3s · Black** · SFX: the heartbeat stops
+## B2 · The Void (5:05–5:35) · *VOID*
 
-## B2 · The Void (6:00–6:35) · *VOID*
-
-**B12 · 6s · Wide**
+**B12 · 5s · Wide**
 - `a young man in a grey t-shirt falling slowly through a cosmic void of swirling coloured spice galaxies, red chilli stars, golden turmeric nebulae, black mustard-seed constellations`
 - Motion: a slow fall, the spice galaxies swirling · SFX: a deep ethereal tone
 
 **B13 · 5s · Medium**
 - `the steel spice box floating beside the falling young man, opening slightly, golden light pouring out, nine glowing points of coloured light circling it`
 
-**B14 · 6s · Wide**
+**B14 · 5s · Wide**
 - `far away in the cosmic void, a giant silhouette of an old woman in a white saree, faceless, made of soft golden light, holding a single glowing grain of rice in her palm`
-- **WHITE SAREE WOMAN** (echoing) EN: "They are starving, beta. Go… feed them." · HI: "वो लोग भूखे हैं, बेटा। जा… उन्हें खिला।"
+- **WHITE SAREE WOMAN** (echoing) EN: "They are starving, beta… and so are we. Go… feed them." · HI: "वो लोग भूखे हैं, बेटा… और हम भी। जा… उन्हें खिला।"
+- *(The hint: the gods are "starving" too, because no true offerings have reached them in 300 years. See story bible §3.6.)*
 
 **B15 · 4s · ECU**
 - `a single glowing grain of rice falling into the steel spice box, blinding golden flash`
 - SFX: a deep temple bell · **hard cut**
 
-## B3 · The Funeral Pyre (6:35–7:40) · *PRANAVARSHA, dawn*
+## B3 · The Funeral Pyre (5:35–6:50) · *PRANAVARSHA, dawn*
 
 **B16 · 5s · Establishing**
 - `cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, painted temple towers, floating temple islands in a pink and gold sky, a distant stone fortress`
@@ -391,7 +372,7 @@ No powers yet, no world explanations (those come in Episode 2).
 - **BHOLA** EN: "ANAND! You're ALIVE!" · HI: "आनंद! तू ज़िंदा है!"
 - **ROHAN/ANAND** (squished) EN: "Who… is… Anand?!" · HI: "आनंद… कौन… है?!"
 
-## B4 · A New World (7:40–8:25) · *PRANAVARSHA*
+## B4 · A New World (6:50–8:00) · *PRANAVARSHA*
 
 **B31 · 4s · Medium**
 - `[BHOLA] holding [ANAND] by the shoulders, worried`
@@ -414,12 +395,21 @@ No powers yet, no world explanations (those come in Episode 2).
 - `reflection in rippling water of a 16-year-old boy's face, warm brown skin, messy black hair, shocked expression`
 - **ROHAN (V.O.)** EN: "And this… isn't my face." · HI: "और ये… मेरा चेहरा नहीं है।"
 
+**B35b · 3s · Memory flash** · *FLASHBACK palette, flickering*
+- `warm faded memory of two small boys, one huge and chubby, one skinny, sharing a single roti on the stone steps of a colourful fortress, laughing`
+- Motion: a flicker, like an old film burning · SFX: children laughing, distorted
+- *(The first memory leak from the real Anand.)*
+
+**B35c · 3s · Close-up**
+- `[ANAND] clutching his head, confused`
+- **ROHAN (V.O.)** EN: "…Whose memory was that?" · HI: "…ये किसकी याद थी?"
+
 **B36 · 5s · Medium** · **SYSTEM PANEL**
 - *Panel:* **QUEST COMPLETE ✓ · Reward: STATUS unlocked**
 - SFX: the System chime
 - **SYSTEM** EN: "Quest complete. Reward: Status unlocked." · HI: "क्वेस्ट पूरा। इनाम: स्टेटस खुला।"
 
-## B5 · The Status Panel (8:25–9:00)
+## B5 · The Status Panel (8:00–9:00)
 
 **B37 · 8s · Close-up** · **SYSTEM PANEL** (hold it, so viewers can pause and read)
 - `[ANAND] sitting on the riverbank staring at the glowing steel spice box in his lap, golden light on his face`
@@ -493,6 +483,6 @@ No powers yet, no world explanations (those come in Episode 2).
 |---|---|---|
 | **No characters (easy, start here)** | C1, C3, C5, A1, A2, A11, A13, A22, A37, A39, A40, B3, B4, B7, B9, B12–B16, B20, B21, B33, B43, R1–R3 | Test the style here |
 | **Rohan (adult) and Aaji** | A3–A10, A12, A14–A21, A23–A36, A38, B1, B2, B5, B6, B8, B10 | Need a Rohan LoRA and an Aaji LoRA |
-| **Anand and Bhola** | C2, B17–B19, B22–B32, B34–B42 | Anand LoRA (the most important one) |
+| **Anand and Bhola** | C2, B17–B19, B22–B32, B34–B35c, B36–B42 | Anand LoRA (the most important one) |
 | **System panels (edit only)** | C3, B25, B26, B27, B36, B37, B38 | Make one template in CapCut or DaVinci |
 | **Reused** | B22 = C2 | |
