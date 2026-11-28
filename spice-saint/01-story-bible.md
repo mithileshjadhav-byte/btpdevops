@@ -7,8 +7,9 @@ that she forgot the salt.
 
 She wakes up as **Asha**, a 10-year-old orphan scullery girl in the castle of
 **Velmora**. In this kingdom, eating spices has been forbidden for 300 years. The
-people live on grey porridge and boiled roots, and everyone is a little sick,
-tired and joyless without knowing why.
+people live on grey porridge and boiled roots. They live in one of the most
+beautiful places imaginable, yet everyone is a little sick, tired and joyless
+without knowing why.
 
 The forbidden "demon weeds" the guards burn are chillies, cumin, turmeric and
 coriander. When Asha cooks with them, the food does more than taste good. It
@@ -19,27 +20,32 @@ She talks to knights like naughty grandsons and scolds princes, and her inner
 voice is always old Kamla Tai.
 
 ## 2. World: Kingdom of Velmora
-- **Look:** grey stone, misty, cold and colourless, roughly late-medieval European.
+- **Look:** a bright, colourful storybook kingdom. Turquoise and coral rooftops,
+  flower valleys, waterfalls, giant glowing mushrooms, pink and gold skies, markets
+  full of coloured cloth. Roughly late-medieval European fantasy, but vivid.
 - **The Pale Church:** rules through food. It hands out bland "pure grain"
   rations and teaches that "flavour is sin, plain food makes a pure soul."
 - **The Burning:** 300 years ago the church burned every spice field and called it
   a holy cleansing. Spices survive only as wild weeds that guards destroy on sight.
-- **Visual motif (important for AI):** the world is *desaturated*. Every time Asha
-  cooks a real dish, colour returns to that scene: warm saffron, turmeric gold,
-  chilli red. Over the season, Velmora gets more colourful. This is cheap to do
-  and tells the story visually.
+- **Visual motif (important for AI): "A world full of colour, except on the plate."**
+  Everything in Velmora is vivid except the food: grey porridge, beige boiled
+  roots, pale bread. When Asha cooks a real dish, the food itself **glows**. Coloured
+  steam and sparkles rise from it, and whoever eats it glows briefly in that
+  taste's colour (see the magic table). It's easy to do with AI and instantly readable.
 
 ## 3. Magic System: The Six Tastes (षड्रस)
 Based on the six tastes of Ayurveda. Each taste, cooked with intention, has an effect:
 
-| Taste | Hindi | Spices / ingredients | Effect in Velmora |
-|---|---|---|---|
-| Sweet | मधुर | jaggery, rice, milk | Heals wounds and fatigue |
-| Sour | अम्ल | tamarind, lemon, kokum | Sharpens the mind, breaks illusions |
-| Salty | लवण | rock salt | Physical strength |
-| Pungent | कटु | chilli, ginger, pepper | Courage, inner fire, warmth |
-| Bitter | तिक्त | fenugreek, turmeric, neem | Purifies poison and curses |
-| Astringent | कषाय | lentils, pomegranate | Calm, protection, shields |
+| Taste | Hindi | Spices / ingredients | Effect in Velmora | Glow colour |
+|---|---|---|---|---|
+| Sweet | मधुर | jaggery, rice, milk | Heals wounds and fatigue | Soft pink |
+| Sour | अम्ल | tamarind, lemon, kokum | Sharpens the mind, breaks illusions | Lime green |
+| Salty | लवण | rock salt | Physical strength | Crystal white-blue |
+| Pungent | कटु | chilli, ginger, pepper | Courage, inner fire, warmth | Fiery red-orange |
+| Bitter | तिक्त | fenugreek, turmeric, neem | Purifies poison and curses | Deep purple |
+| Astringent | कषाय | lentils, pomegranate | Calm, protection, shields | Teal |
+
+A balanced six-taste dish glows **rainbow-gold**.
 
 **Rules**
 1. Effects need balance. Too much of one taste backfires (for example, too much
@@ -97,8 +103,9 @@ Use this as the base for **every** image prompt:
 
 `2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual`
 
-- **Velmora palette (no spice):** `desaturated, cold grey-blue, misty, muted colours`
-- **Spice scenes palette:** `warm saffron, turmeric gold, chilli red, glowing steam, warm candlelight`
+- **Velmora palette:** `vibrant colourful fantasy kingdom, lush flowers, turquoise and coral rooftops, bright skies, storybook colours`
+- **Bland food (always):** `dull grey-beige, colourless, unappetising`, the only drab thing in any frame
+- **Spice magic:** `food glowing with magical light, coloured sparkling steam, warm saffron and turmeric gold, aura in the taste's glow colour`
 - **Mumbai flashbacks:** `monsoon rain, neon signs, wet streets, warm yellow street lamps, nostalgic`
 - **Negative prompt:** `3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry`
 
@@ -107,15 +114,15 @@ Use this as the base for **every** image prompt:
 | # | Title (EN / HI) | Dish | Story |
 |---|---|---|---|
 | 1 | Last Order / आख़िरी ऑर्डर | Vada pav (memory) | Kamla Tai dies in Mumbai and wakes up as Asha. She tastes the grey porridge in horror and spots "demon weed" chillies being burned. |
-| 2 | The First Tadka / पहला तड़का | Simple dal tadka | She cooks in secret at night. Garrek catches her, tastes it, and his pain fades. Colour appears for the first time. |
+| 2 | The First Tadka / पहला तड़का | Simple dal tadka | She cooks in secret at night. Garrek catches her, tastes it, and his pain fades. The first spice glow appears. |
 | 3 | Mirchi / मिर्ची | Roasted chilli | A stray cat steals her chillies and causes chaos in the kitchen. She nearly gets caught by the Head Cook. |
 | 4 | The Prince Who Tastes Nothing / बेस्वाद राजकुमार | — | Asha meets Lorran and learns about his curse. He dismisses her and she scolds him like a grandson. |
 | 5 | Six Tastes / छह स्वाद | Kokum sherbet | In a forbidden cellar she finds an old recipe book that explains the six tastes. It's handwritten **in Devanagari.** Someone from Earth was here before her. |
-| 6 | The Night Market / रात का बाज़ार | Pav bhaji | With Garrek she opens a secret food stall in the slums. Sick, grey people start to recover. Rumours of a "Spice Saint" spread. |
+| 6 | The Night Market / रात का बाज़ार | Pav bhaji | With Garrek she opens a secret food stall in the slums. Sick, tired people start to recover. Rumours of a "Spice Saint" spread. |
 | 7 | The Purifier / शुद्धिकर्ता | — | Odric hears the rumours. Guards raid the night market and Asha barely escapes. |
 | 8 | Bitter Medicine / कड़वी दवा | Methi (fenugreek) curry | She tries to break Lorran's curse with bitterness. It half works: he tastes one moment of sweetness and cries. |
 | 9 | Trial by Taste / स्वाद की परीक्षा | — | Asha is arrested for witchcraft. Lorran defends her in public. Odric demands a trial: she has to cook before the court, and poison is suspected. |
-| 10 | The Saint's Thali / संत की थाली | Six-taste thali | She cooks a perfect six-taste thali. Lorran's curse breaks and the whole hall fills with colour. Odric's secret spice garden is exposed. **Hook for season 2:** in Odric's dungeon, an old woman is chained, the author of the recipe book, and she whispers in Hindi: "Took you long enough." |
+| 10 | The Saint's Thali / संत की थाली | Six-taste thali | She cooks a perfect six-taste thali. Lorran's curse breaks and the whole hall blazes with rainbow-gold spice light. Odric's secret spice garden is exposed. **Hook for season 2:** in Odric's dungeon, an old woman is chained, the author of the recipe book, and she whispers in Hindi: "Took you long enough." |
 
 ## 7. Recurring Elements
 - **Cold open:** every episode starts with a 3-second sizzle shot (tadka hitting oil).

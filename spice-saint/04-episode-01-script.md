@@ -23,7 +23,9 @@ In the prompts below, replace each `[TOKEN]` with the character's design prompt
 ### Palettes
 - **MUMBAI:** `monsoon rain, neon signs, wet street reflections, warm yellow street lamps, nostalgic, warm colours`
 - **VOID:** `white glowing void, soft mist, dreamlike`
-- **VELMORA:** `desaturated, cold grey-blue, misty, muted colours, medieval stone`
+- **VELMORA:** `vibrant colourful fantasy kingdom, lush flowers, turquoise and coral rooftops, bright skies, storybook colours`
+- **BLAND FOOD:** `dull grey-beige, colourless, unappetising` (the only drab thing in the frame)
+- **SPICE MAGIC:** `food glowing with magical light, coloured sparkling steam, golden aura`
 
 ### Voices (same voice in EN and HI)
 | Role | Voice direction |
@@ -46,7 +48,7 @@ In the prompts below, replace each `[TOKEN]` with the character's design prompt
   bowl symbol. It crosses worlds with Kamla.
 - **Mirchi's red ear:** in this episode the cat bites a chilli and its ear tip
   turns red permanently.
-- **First spark:** tasting a chilli makes a tiny wave of colour ripple out from Asha.
+- **First spark:** tasting a chilli makes a ripple of fiery red-orange spice glow pulse out from Asha.
 
 ---
 
@@ -170,15 +172,15 @@ In the prompts below, replace each `[TOKEN]` with the character's design prompt
 ## SCENE 3 — CASTLE KITCHEN, VELMORA · DAWN (1:10–2:15)
 
 **16 · 4s · Establishing** · *VELMORA*
-- Image: `grey medieval stone castle on a cliff at dawn, thick fog, bare black trees, desaturated, gloomy`
+- Image: `colourful fantasy castle with turquoise roofs and flower-covered towers on a cliff above a lush valley at sunrise, waterfalls, pink and gold clouds, glowing giant mushrooms`
 - SFX: a heavy iron bell clangs three times
 
 **17 · 4s · Medium** · *VELMORA*
-- Image: `[ASHA] waking up with a gasp on a pile of straw in a cold dark medieval kitchen, other thin servant children sleeping around her, cold ashes in a huge hearth`
+- Image: `[ASHA] waking up with a gasp on a pile of straw in a medieval castle kitchen, morning light through a colourful stained-glass window, other thin servant children sleeping around her, ashes in a huge hearth`
 - Motion: she bolts upright, breathing hard
 
 **18 · 4s · POV close-up** · *VELMORA*
-- Image: `small brown child hands held up in front of the face, palms up, dim grey stone kitchen background`
+- Image: `small brown child hands held up in front of the face, palms up, colourful castle kitchen with stained-glass light in the background`
 - Motion: the fingers slowly curl
 - **KAMLA (V.O.)**
   - EN: "…These are not my hands."
@@ -198,14 +200,14 @@ In the prompts below, replace each `[TOKEN]` with the character's design prompt
   - HI: "उठो, कामचोर चूहों! दलिये की लाइन में लगो!"
 
 **21 · 5s · Wide** · *VELMORA*
-- Image: `line of thin tired medieval servants with grey pale faces shuffling with wooden bowls in a stone kitchen, some coughing, [ASHA] in the middle looking around`
+- Image: `line of thin tired medieval servants with pale exhausted faces shuffling with wooden bowls in a bright colourful castle kitchen full of flowers and stained-glass light, some coughing, [ASHA] in the middle looking around`
 - Motion: the line shuffles forward, someone coughs
 - **KAMLA (V.O.)**
-  - EN: "Everyone here looks… grey. Like boiled cabbage."
-  - HI: "यहाँ सब के सब… फीके लग रहे हैं। उबली पत्तागोभी जैसे।"
+  - EN: "Such a beautiful place… and everyone looks half-dead. Like boiled cabbage."
+  - HI: "इतनी सुंदर जगह… और सब के सब अधमरे लग रहे हैं। उबली पत्तागोभी जैसे।"
 
 **22 · 3s · Close-up** · *VELMORA*
-- Image: `grey lumpy porridge plopping into a wooden bowl from an iron ladle`
+- Image: `dull grey lumpy porridge plopping into a wooden bowl from an iron ladle, the only colourless thing in a bright colourful kitchen`
 - SFX: a heavy wet plop
 
 **23 · 4s · Medium** · *VELMORA*
@@ -254,15 +256,15 @@ In the prompts below, replace each `[TOKEN]` with the character's design prompt
   - EN: "No supper. As if I'd miss *that*."
   - HI: "रात का खाना बंद। जैसे मुझे *उसकी* बड़ी याद आएगी।"
 
-**30 · 5s · Wide, through the window** · *VELMORA, except the chillies and fire*
-- Image: `view through a small castle kitchen window, armored guards throwing bundles of red chillies and green herbs onto a bonfire in a grey courtyard, a guard captain with a white plumed helmet shouting, everything grey except the bright red chillies and orange fire`
+**30 · 5s · Wide, through the window** · *VELMORA*
+- Image: `view through a small castle kitchen window, armored guards throwing bundles of red chillies and green herbs onto a bonfire in a colourful flower-filled castle courtyard with turquoise rooftops, a guard captain with a white plumed helmet shouting, vibrant`
 - Motion: the fire crackles, bundles are thrown in
 - **GUARD CAPTAIN**
   - EN: "Burn every demon weed! By order of the High Purifier!"
   - HI: "हर शैतानी घास जला दो! महाशुद्धिकर्ता का हुक्म है!"
 
-**31 · 4s · Extreme close-up** · *colour pop*
-- Image: `bright red dried chillies tumbling into orange flames, vivid colour against a grey background`
+**31 · 4s · Extreme close-up**
+- Image: `bright red dried chillies tumbling into orange flames, vivid, sparks against a blue evening sky`
 - **ASHA** (whispers)
   - EN: "Lal mirchi… those are chillies!"
   - HI: "लाल मिर्च… ये तो मिर्चियाँ हैं!"
@@ -312,17 +314,17 @@ In the prompts below, replace each `[TOKEN]` with the character's design prompt
   - EN: "That old woman's coin… it came with me?"
   - HI: "उस बुढ़िया का सिक्का… मेरे साथ आ गया?"
 
-**39 · 6s · Wide** · *grey, then a ripple of colour*
-- Image: `[ASHA] biting the tip of a red chilli in a grey moonlit courtyard, a ripple of warm golden light spreading out from her, the grass at her feet turning vivid green, [MIRCHI] staring in awe`
-- Motion: a ring of colour pulses outward from her, then slowly fades back to grey
+**39 · 6s · Wide** · *first spice glow*
+- Image: `[ASHA] biting the tip of a red chilli in a moonlit courtyard full of colourful flowers and glowing mushrooms, a ripple of fiery red-orange magical light spreading out from her, glowing sparks rising, flowers around her blooming wider, [MIRCHI] staring in awe`
+- Motion: a ring of red-orange glow pulses outward from her, flowers bloom, then the glow softly fades
 - SFX: a soft warm chime, a heartbeat
 - **KAMLA (V.O.)**
   - EN: "Fine. If this world has forgotten flavour…"
   - HI: "ठीक है। अगर इस दुनिया ने स्वाद भुला दिया है…"
 
 **40 · 6s · Title**
-- Image: `a single red chilli falling into a glowing pan of oil, explosion of warm golden light and colour spreading across a grey world, sparks of spice, epic`
-- Motion: the chilli hits the oil and colour bursts across the frame
+- Image: `a single red chilli falling into a glowing pan of oil, explosion of glowing golden spice light and rainbow sparkles spreading across a colourful fantasy kingdom, sparks of spice, epic`
+- Motion: the chilli hits the oil and golden spice light bursts across the frame
 - SFX: **the signature sizzle**, then the theme music starts
 - **KAMLA (V.O.)**
   - EN: "…then I'll cook it back."

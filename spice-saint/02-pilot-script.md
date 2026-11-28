@@ -48,37 +48,37 @@ Every image prompt = **shot prompt + style base** from the story bible
 
 ## Act 2 — Velmora (0:18–0:45)
 
-**Shot 6 · 0:18–0:21 · Close-up (hard cut, colour drops to grey)**
-- Image: `grey lumpy porridge plopping into a wooden bowl, dim medieval stone castle kitchen, desaturated, cold grey-blue, misty`
+**Shot 6 · 0:18–0:21 · Close-up (hard cut to a bright fantasy world)**
+- Image: `dull grey lumpy porridge plopping into a wooden bowl, colourless food, behind it a medieval castle kitchen with colourful stained-glass window light, flowers on the windowsill, vibrant`
 - Motion: the porridge drops heavily
 - SFX: wet plop, a cold echo
 
 **Shot 7 · 0:21–0:24 · POV close-up**
-- Image: `small brown child hands held up in front of face, palms up, dim grey stone kitchen background, desaturated`
+- Image: `small brown child hands held up in front of face, palms up, colourful castle kitchen with stained-glass light in the background`
 - Motion: the fingers slowly curl
 - **KAMLA (inner voice, same old voice)**
   - EN: "…These are not my hands."
   - HI: "…ये मेरे हाथ नहीं हैं।"
 
 **Shot 8 · 0:24–0:28 · Medium**
-- Image: *(Asha design prompt)* `+ looking at her reflection in a dented copper pot, shocked expression, grey stone kitchen, desaturated`
+- Image: *(Asha design prompt)* `+ looking at her reflection in a dented copper pot, shocked expression, colourful castle kitchen`
 - Motion: her reflection blinks, she touches her own face
 
 **Shot 9 · 0:28–0:31 · Medium**
-- Image: `fat bald medieval head cook with apron and wooden ladle shouting, pointing, grey stone castle kitchen, desaturated, comedic angry`
+- Image: `fat bald medieval head cook with apron and wooden ladle shouting, pointing, colourful castle kitchen, comedic angry`
 - **HEAD COOK**
   - EN: "Eat your porridge, girl! Pure food for pure souls!"
   - HI: "दलिया खा, लड़की! शुद्ध खाना, शुद्ध आत्मा!"
 
 **Shot 10 · 0:31–0:36 · Close-up (comedy beat)**
-- Image: *(Asha design prompt)* `+ tasting porridge from wooden spoon, face of absolute disgust and horror, comedic anime reaction, desaturated`
+- Image: *(Asha design prompt)* `+ tasting porridge from wooden spoon, face of absolute disgust and horror, comedic anime reaction, bright colourful kitchen, dull grey porridge`
 - Motion: her face slowly twists, a little shiver
 - **ASHA (spoken, child's voice, but deadpan)**
   - EN: "No salt. No spice. No *soul*."
   - HI: "न नमक। न मसाला। न जान।"
 
 **Shot 11 · 0:36–0:41 · Wide, through a window**
-- Image: `view through a castle kitchen window, armored guards throwing bundles of red chillies and green herbs onto a bonfire in a grey castle courtyard, sign reading DEMON WEED, desaturated except the bright red chillies and orange fire`
+- Image: `view through a castle kitchen window, armored guards throwing bundles of red chillies and green herbs onto a bonfire in a colourful flower-filled castle courtyard with turquoise rooftops, sign reading DEMON WEED, vibrant`
 - Motion: the fire crackles, chillies tumble into the flames
 - SFX: crackling fire
 
@@ -96,8 +96,8 @@ Every image prompt = **shot prompt + style base** from the story bible
   - HI: "ठीक है। अगर इस दुनिया ने स्वाद भुला दिया है…"
 
 **Shot 14 · 0:51–1:00 · Title card**
-- Image: `a single red chilli falling into a glowing pan of oil, explosion of warm golden light and colour spreading across a grey world, sparks of spice, epic`
-- Motion: the chilli hits the oil and colour bursts outward across the whole frame
+- Image: `a single red chilli falling into a glowing pan of oil, explosion of glowing golden spice light and rainbow sparkles spreading across a colourful fantasy kingdom, sparks of spice, epic`
+- Motion: the chilli hits the oil and golden spice light bursts outward across the whole frame
 - SFX: the big signature sizzle, then music
 - **KAMLA (V.O.)**
   - EN: "…then I'll cook it back."
