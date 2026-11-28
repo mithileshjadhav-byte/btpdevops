@@ -1,132 +1,278 @@
-# Story Bible — The Spice Saint / मसाला संत
+# Story Bible — RASA: The Spice Warrior / रस: मसाला योद्धा
 
-## 1. Premise
-**Kamla Tai**, 70, has sold vada pav at the same corner in Dadar, Mumbai for fifty
-years. One monsoon night she collapses at her stove, and her last thought is
-that she forgot the salt.
+> *Working title. Alternatives: "The Spice Saint / मसाला संत", "Masala Kshatriya".*
 
-She wakes up as **Asha**, a 10-year-old orphan scullery girl in the castle of
-**Velmora**. In this kingdom, eating spices has been forbidden for 300 years. The
-people live on grey porridge and boiled roots. They live in one of the most
-beautiful places imaginable, yet everyone is a little sick, tired and joyless
-without knowing why.
+## 1. The Hook (one sentence)
+**A failed Mumbai street-food cook is reborn in a world of spirit warriors and
+demons, where nobody knows that spices hold power, and he becomes the strongest
+being in that world by feeding people.**
 
-The forbidden "demon weeds" the guards burn are chillies, cumin, turmeric and
-coriander. When Asha cooks with them, the food does more than taste good. It
-**heals, strengthens and changes people.**
+## 2. Premise
+**Rohan Kale**, 24, took over his late grandmother's vada pav stall in Dadar.
+He's a lazy, mediocre cook who never really listened when Aaji (grandma) Kamla
+tried to teach him. The stall is failing.
 
-**Core contrast (the comedy engine):** a child's face with a grandmother's mind.
-She talks to knights like naughty grandsons and scolds princes, and her inner
-voice is always old Kamla Tai.
+One monsoon night his last customer is a frail old woman in a white saree. He
+is starving himself, but he gives her his last vada pav for free. She smiles:
+*"Your Aaji fed this city for fifty years. Let's see what you can do."*
 
-## 2. World: Kingdom of Velmora
-- **Look:** a bright, colourful storybook kingdom. Turquoise and coral rooftops,
-  flower valleys, waterfalls, giant glowing mushrooms, pink and gold skies, markets
-  full of coloured cloth. Roughly late-medieval European fantasy, but vivid.
-- **The Pale Church:** rules through food. It hands out bland "pure grain"
-  rations and teaches that "flavour is sin, plain food makes a pure soul."
-- **The Burning:** 300 years ago the church burned every spice field and called it
-  a holy cleansing. Spices survive only as wild weeds that guards destroy on sight.
-- **Visual motif (important for AI): "A world full of colour, except on the plate."**
-  Everything in Velmora is vivid except the food: grey porridge, beige boiled
-  roots, pale bread. When Asha cooks a real dish, the food itself **glows**. Coloured
-  steam and sparkles rise from it, and whoever eats it glows briefly in that
-  taste's colour (see the magic table). It's easy to do with AI and instantly readable.
+Minutes later a live wire falls into the flood water. Rohan pushes a schoolboy
+to safety and dies, clutching Aaji's steel **masala dabba** (spice box).
 
-## 3. Magic System: The Six Tastes (षड्रस)
-Based on the six tastes of Ayurveda. Each taste, cooked with intention, has an effect:
+He wakes up in **Pranavarsha**, in the body of **Anand**, 16, a kitchen boy at a
+frontier fort of demon hunters. Anand was born with **zero prana** (spirit power),
+and everyone calls him **"Khaali," the empty one**.
 
-| Taste | Hindi | Spices / ingredients | Effect in Velmora | Glow colour |
-|---|---|---|---|---|
-| Sweet | मधुर | jaggery, rice, milk | Heals wounds and fatigue | Soft pink |
-| Sour | अम्ल | tamarind, lemon, kokum | Sharpens the mind, breaks illusions | Lime green |
-| Salty | लवण | rock salt | Physical strength | Crystal white-blue |
-| Pungent | कटु | chilli, ginger, pepper | Courage, inner fire, warmth | Fiery red-orange |
-| Bitter | तिक्त | fenugreek, turmeric, neem | Purifies poison and curses | Deep purple |
-| Astringent | कषाय | lentils, pomegranate | Calm, protection, shields | Teal |
+The masala dabba came with him, and it has changed.
 
-A balanced six-taste dish glows **rainbow-gold**.
+## 3. The World: Pranavarsha (प्राणवर्ष)
+A bright, colourful realm inspired by Indian mythology: temple cities with
+painted gopurams, lotus lakes, jungles full of glowing flowers, floating
+mountain shrines, festival markets.
 
-**Rules**
-1. Effects need balance. Too much of one taste backfires (for example, too much
-   chilli means reckless rage).
-2. Intention matters: food cooked in anger is weaker.
-3. A dish with all six tastes in perfect balance (a *thali*) can work a miracle.
-   This is the "Saint's dish" of legend.
+### Spirit power: Prana (प्राण)
+- Every living being has **prana**, life force. Warriors draw on it to fight.
+- Prana flows through the **seven chakras**. Each chakra a warrior opens is one
+  rank of power, and that is the power ranking of the whole series (see §6).
+- Most warriors spend decades meditating to open two or three chakras.
 
-## 4. Main Cast (keep to 5 for AI consistency)
+### The threat: the Patala Rift
+- A wound in the earth opened long ago and leaks **asuras, rakshasas,
+  pishachas (ghouls), vetalas (corpse spirits)** and monstrous beasts.
+- Behind them sleeps **Kshudhasura (क्षुधासुर), the Asura of Hunger**, a demon
+  that devours prana itself. Every demon is one of his mouths.
+- Humanity is losing. The demons grow stronger and the warriors grow tired.
 
-### Asha / Kamla Tai — protagonist
-- **Body:** 10-year-old girl, small, dark brown skin, big dark eyes, a long thick
-  braid tied with a faded orange cloth, a turmeric stain on her apron.
-- **Mind:** 70-year-old Mumbai auntie. Blunt, warm, stubborn, haggles over
-  everything, calls everyone *beta*.
-- **Want:** to cook again and feed people properly.
-- **Fear:** being useless and forgotten again.
-- **Catchphrase:** EN "Eat while it's hot." / HI "गरम-गरम खा ले।"
-- **Design prompt:**
-  `anime girl, 10 years old, dark brown skin, large expressive dark eyes, long thick black braid tied with faded orange cloth, simple grey servant dress, cream apron with yellow turmeric stain, barefoot, determined grin, 2D cel-shaded anime, character model sheet, front view, side view, back view, white background`
+### The food: beautiful, but empty
+- Pranavarsha's food is **gorgeous and colourful**: rainbow rice, flower salads,
+  bright fruits, jewel-coloured sweets. People eat it for pleasure, but it gives
+  almost no prana.
+- **Spices grow everywhere, but nobody eats them.** Turmeric, chilli and saffron
+  are ground into **festival colours, temple dyes, rangoli powder and perfume**.
+  Eating them is considered strange and even disrespectful.
+- Warriors take **grey prana-pills** sold by the **Rasayana Guild** (alchemists).
+  The pills are bitter, expensive and weak, and the guild keeps them a monopoly.
+  They're the only grey thing in this colourful world.
+- **The lost art:** long ago the **Rasa-Siddhas** knew that spices *cooked the
+  right way*, bloomed in hot ghee (*tadka*) and balanced by the six tastes,
+  release enormous prana. That knowledge was destroyed. Rohan grew up
+  watching his grandmother do it every day.
 
-### Garrek — the bodyguard
-- **Look:** a huge, scarred former soldier, now the castle's woodcutter. Grey
-  stubble, one eye scarred shut, a broken sword worn as a pendant.
-- **Role:** her first customer. The first dish (sweet + pungent) eases his
-  constant war-wound pain and he cries silently. From then on he quietly
-  protects her.
-- **Design prompt:**
-  `anime man, 45 years old, very tall and broad, pale skin, grey stubble, short grey hair, scar over closed left eye, worn brown leather vest, broken sword pendant on cord, gentle sad expression, 2D cel-shaded anime, character model sheet, white background`
+## 4. The Power System (three layers)
 
-### Prince Lorran — the cursed prince
-- **Look:** 14, thin, silver-blond hair, pale, tired eyes, elegant but colourless clothes.
-- **Curse:** he tastes nothing at all. Everything is ash in his mouth, and he is
-  slowly fading. The church says it is a holy blessing.
-- **Arc:** from bored and cold, to curious, to Asha's ally against the church.
-- **Design prompt:**
-  `anime boy, 14 years old, thin, pale skin, messy silver-blond hair, tired grey eyes, elegant pale grey royal tunic with faded silver embroidery, bored melancholy expression, 2D cel-shaded anime, character model sheet, white background`
+### Layer 1: RASA, spice power (temporary boosts for whoever eats)
+The masala dabba becomes the **Akshaya Dabba (अक्षय डब्बा)**, after the Akshaya
+Patra, the never-empty vessel of the Mahabharata. It never runs out and has
+**nine slots**. At the start only two are filled, from Aaji's box. Finding the
+other seven spices is the series' quest.
 
-### High Purifier Odric — antagonist
-- **Look:** tall, gaunt, white robes, a gold bowl-shaped holy symbol, smiles
-  without his eyes.
-- **Secret:** he knows spice magic is real. He hoards a hidden spice garden and
-  eats in secret to stay young. Controlling food means controlling the kingdom.
-- **Design prompt:**
-  `anime man, 60 years old but youthful face, tall and gaunt, pale skin, long white hair, flowing white and gold priest robes, gold bowl-shaped holy symbol on chest, calm cold smile, 2D cel-shaded anime, character model sheet, white background`
+| # | Spice | Power when eaten | Glow | Side effect if overdone | Real-world note (for recipe segments) |
+|---|---|---|---|---|---|
+| 1 | **Haldi** (turmeric) | Healing, regeneration | Gold | Drowsiness | Curcumin is studied for anti-inflammatory effects |
+| 2 | **Lal Mirch** (red chilli) | Agni fire, raw strength | Crimson | Rage, burning | Capsaicin raises body heat and metabolism |
+| 3 | **Rai** (mustard seed) | Explosive bursts (the seeds *pop*) | Orange sparks | Recoil, bruising | Releases flavour when it pops in hot oil |
+| 4 | **Kali Mirch** (black pepper) | Lightning speed, reflexes | Violet lightning | Trembling nerves | Piperine greatly boosts curcumin absorption |
+| 5 | **Adrak** (ginger) | Endurance, an iron-hard *vajra* body | Amber | Heaviness | Traditionally used for digestion and nausea |
+| 6 | **Jeera** (cumin) | **Multiplier:** doubles the other spices | Bronze | Prana overload | Classic digestive spice |
+| 7 | **Elaichi** (cardamom) | Wind, agility, mental clarity | Mint green | Light-headedness | Aromatic, used for digestion and breath |
+| 8 | **Hing** (asafoetida) | Purifies demon poison, wards off spirits | White smoke | Foul breath (comedy) | Traditionally used against bloating |
+| 9 | **Kesar** (saffron) | Legendary: divine connection, amplifies everything | Radiant saffron-gold | Unknown, never tried | The world's most expensive spice |
 
-### Mirchi (मिर्ची) — the cat
-- A skinny stray grey cat with one red-tipped ear. It eats only Asha's food and
-  steals chillies. It is the mascot, the comic relief and great for Shorts.
-- **Design prompt:**
-  `anime cat, skinny grey stray cat, one ear tip bright red like a chilli, big yellow eyes, mischievous expression, 2D cel-shaded anime, model sheet, multiple poses, white background`
+**Combos are the strategy layer:**
+- **Haldi + Kali Mirch** = super-healing. This is based on a real fact: black
+  pepper boosts turmeric absorption, which makes a great educational hook.
+- **Mirch + Rai** = explosive fire strikes.
+- **Jeera + anything** = double power, at the risk of overload.
+- **Rules:** balance the six tastes (sweet, sour, salty, pungent, bitter, astringent),
+  cook with sincere intent, and bloom the spices properly in hot ghee. Food
+  cooked in anger or greed is weak.
 
-## 5. Art Style Guide
-Use this as the base for **every** image prompt:
+> In recipe segments, phrase health facts as "traditionally used" or "studied
+> for"; never as medical claims.
 
+### Layer 2: ANNADAAN, the power of feeding (permanent growth for Anand)
+In Indian tradition, *annadaan* (giving food) is called the greatest gift.
+- **Every time Anand sincerely feeds someone in need, prana flows back into him.**
+- The greater the need, the greater the return: a starving child gives more than
+  a well-fed lord. It cannot be faked, and feeding people for profit or fame
+  gives nothing.
+- This is how a boy with *zero* prana opens all seven chakras. **He gets stronger
+  by nourishing others, not by fighting.** That's the heart of the series.
+- At first he's **support only**: his food powers others but he can't fight.
+  From the end of Season 1 he fights too.
+
+### Layer 3: PRASAD, divine blessings (unique powers)
+- Anand cooks *bhog* (sacred food offerings) and offers it at the shrines of devas.
+- If a deity accepts it, the food returns as **prasad** and grants a **divine
+  blessing**, a new technique or a weapon upgrade:
+  - **Agni** (fire): *Agni-Tadka*, his cooking fire becomes divine fire for battle
+  - **Vayu** (wind): wind-blade strikes and flight-leaps
+  - **Varuna** (water): cleansing tides, purifying corrupted land
+  - **Surya** (sun): the Akshaya Dabba's true power awakens
+  - **Annapurna** (goddess of food): the final blessing
+- **His weapon:** an iron **kadhai** (wok) as a shield and a giant ladle that
+  becomes the **Kadchi-Gada**, a mace like Bhima's and Hanuman's. A cook who fights
+  with his kitchen.
+
+> **Respect rule:** the gods are always benevolent and above everyone. Anand
+> becomes the most powerful *being in Pranavarsha* through their blessings. He
+> never fights or outranks a deity, which matters to an Indian audience.
+
+## 5. Main Cast
+
+### Anand (Rohan Kale) — protagonist
+- **Body:** 16, lean and wiry, warm brown skin, messy black hair, bright eyes,
+  a burn scar on his left hand (from the electric shock), and an orange cloth
+  headband from Aaji's stall.
+- **Mind:** a 24-year-old Mumbai guy. Funny and street-smart, quick to joke and
+  haggle, secretly full of regret for not learning from Aaji while she was alive.
+- **Arc:** from someone who never took cooking seriously, to the greatest cook,
+  and in the end the strongest being in the world. He finally becomes the person
+  his grandmother believed he could be.
+- **Catchphrase:** EN "Eat while it's hot." / HI "गरम-गरम खा ले।" (Aaji's line, which becomes his)
+- **Design prompt:** `anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin, 2D cel-shaded anime, character model sheet, front view, side view, back view, white background`
+- **Battle form (later):** `+ glowing chakra lines on arms, flaming giant iron ladle mace, iron wok shield on back, saffron-gold aura`
+
+### Devika — heroine and captain of the demon hunters
+- 17, the strongest young warrior at the fort. A spear user who is proud,
+  serious and secretly kind.
+- A wound from an asura's claw is **poisoning her prana**, and she's slowly dying.
+  The healers have given up. Anand's haldi, kali mirch and hing broth saves her
+  (Episode 5). She's furious that a kitchen boy did it.
+- Over the series she becomes his partner in battle and his love interest.
+- **Design prompt:** `anime girl, 17 years old, warrior, fair-brown skin, long black hair in a high braid with gold rings, sharp eyes, crimson and gold armor with lotus motifs, long spear, serious proud expression, 2D cel-shaded anime, character model sheet, white background`
+
+### Bhola — the always-hungry giant
+- 19 and enormous, the fort's worst recruit. No food ever fills him, because he
+  has a huge, empty prana capacity (a nod to Bhima, the great eater of the
+  Mahabharata).
+- He's Anand's **first "power-fed" fighter**. On spice food he becomes a titan.
+  He's loyal, sweet and funny.
+- **Design prompt:** `anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful, 2D cel-shaded anime, character model sheet, white background`
+
+### Mirchi (मिर्ची) — the Yali cub
+- A baby **Yali**, the lion-elephant guardian from South Indian temple art,
+  about the size of a cat. It only eats chillies.
+- **The more Anand feeds it, the bigger it grows**, from a mascot to a mount to a
+  giant guardian beast.
+- **Design prompt:** `cute anime baby yali creature, small lion-like body with tiny elephant trunk, colourful temple-art patterns, big round eyes, red-tipped ears, fluffy mane, mischievous, 2D cel-shaded anime, model sheet, multiple poses, white background`
+
+### Dhanu Baba — the mentor
+- A blind old hermit in the hills, the last living **Rasa-Siddha**. He teaches
+  Anand the six tastes, the nine spices and real technique.
+- **Secret:** he was once the teacher of the villain Kaalnemi.
+- **Design prompt:** `anime old hermit, 80 years old, thin, dark skin, long white beard and matted hair, cloudy blind eyes, saffron cloth, wooden staff, rudraksha beads, gentle knowing smile, 2D cel-shaded anime, character model sheet, white background`
+
+### Acharya Kaalnemi — the villain (human face)
+- The Grand Alchemist of the Rasayana Guild, who controls the grey prana-pills.
+- **Secret:** he is a rakshasa disguised as a sage, like Kalanemi in the
+  Ramayana. He serves Kshudhasura and keeps humanity weak through the pill
+  monopoly.
+- **Design prompt:** `anime man, appears 50, tall and thin, pale grey-blue skin tone, long silver hair, elegant black and silver alchemist robes, glowing pill-vial necklace, calm smile with cold eyes, 2D cel-shaded anime, character model sheet, white background`
+
+### Kshudhasura — the final villain
+- The Asura of Hunger, a colossal shadow made of mouths that devours prana.
+  It sleeps beneath the Patala Rift.
+- **Design prompt:** `colossal dark asura demon made of shadow and countless gaping mouths, glowing hungry eyes, horns, cracked earth and red light below, terrifying, epic scale, 2D anime`
+
+### The Woman in the White Saree (Goddess Annapurna)
+- The mysterious last customer who brought Rohan to Pranavarsha. She's
+  **Annapurna, goddess of food and nourishment**, in disguise. She appears rarely
+  and never fights. The audience realises who she is slowly, over the series.
+
+## 6. Power Ranking: the Seven Chakras
+| Rank | Chakra | What it unlocks for Anand | When |
+|---|---|---|---|
+| 0 | — | "Khaali": zero prana, support only | S1 start |
+| 1 | **Muladhara** (root) | He can sense the prana inside ingredients | S1 Ep 4 |
+| 2 | **Svadhisthana** (sacral) | Mass cooking: one pot powers hundreds | S1 Ep 8 |
+| 3 | **Manipura** (solar plexus) | **He can eat his own food and fight** | S1 Ep 12 |
+| 4 | **Anahata** (heart) | He feels the hunger and pain of everyone nearby and heals through food | S2 |
+| 5 | **Vishuddha** (throat) | Mantra-cooking: his voice blesses food across distance | S3 |
+| 6 | **Ajna** (third eye) | He sees the true *rasa* (essence) of everything, even a demon's hunger | S4 |
+| 7 | **Sahasrara** (crown) | **Annadata form**: infinite nourishment, the strongest being in Pranavarsha | Finale |
+
+## 7. Art Style Guide
+**Base for every prompt:**
 `2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual`
 
-- **Velmora palette:** `vibrant colourful fantasy kingdom, lush flowers, turquoise and coral rooftops, bright skies, storybook colours`
-- **Bland food (always):** `dull grey-beige, colourless, unappetising`, the only drab thing in any frame
-- **Spice magic:** `food glowing with magical light, coloured sparkling steam, warm saffron and turmeric gold, aura in the taste's glow colour`
-- **Mumbai flashbacks:** `monsoon rain, neon signs, wet streets, warm yellow street lamps, nostalgic`
+- **Pranavarsha:** `vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus lakes, glowing flowers, festival colours, floating mountain shrines`
+- **Food (always colourful):** `vibrant colourful food, jewel-toned, glossy, steam, appetising, Indian food anime style`
+- **Spice magic:** `food glowing with magical light, sparkling coloured steam, aura in the spice's glow colour, swirling spice particles`
+- **Prana-pills (the only drab thing):** `dull grey pills, lifeless`
+- **Demons:** `dark smoky asura, glowing red eyes, cracked obsidian skin, monstrous`
+- **Mumbai:** `monsoon rain, neon signs, wet streets, warm yellow street lamps, nostalgic`
 - **Negative prompt:** `3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry`
 
-## 6. Season 1 Arc (10 episodes × 2–3 min)
+## 8. Series Structure
 
-| # | Title (EN / HI) | Dish | Story |
+### Season 1 — "The Empty One / खाली" (12 episodes)
+| # | Title (EN / HI) | Spice / power moment | Story |
 |---|---|---|---|
-| 1 | Last Order / आख़िरी ऑर्डर | Vada pav (memory) | Kamla Tai dies in Mumbai and wakes up as Asha. She tastes the grey porridge in horror and spots "demon weed" chillies being burned. |
-| 2 | The First Tadka / पहला तड़का | Simple dal tadka | She cooks in secret at night. Garrek catches her, tastes it, and his pain fades. The first spice glow appears. |
-| 3 | Mirchi / मिर्ची | Roasted chilli | A stray cat steals her chillies and causes chaos in the kitchen. She nearly gets caught by the Head Cook. |
-| 4 | The Prince Who Tastes Nothing / बेस्वाद राजकुमार | — | Asha meets Lorran and learns about his curse. He dismisses her and she scolds him like a grandson. |
-| 5 | Six Tastes / छह स्वाद | Kokum sherbet | In a forbidden cellar she finds an old recipe book that explains the six tastes. It's handwritten **in Devanagari.** Someone from Earth was here before her. |
-| 6 | The Night Market / रात का बाज़ार | Pav bhaji | With Garrek she opens a secret food stall in the slums. Sick, tired people start to recover. Rumours of a "Spice Saint" spread. |
-| 7 | The Purifier / शुद्धिकर्ता | — | Odric hears the rumours. Guards raid the night market and Asha barely escapes. |
-| 8 | Bitter Medicine / कड़वी दवा | Methi (fenugreek) curry | She tries to break Lorran's curse with bitterness. It half works: he tastes one moment of sweetness and cries. |
-| 9 | Trial by Taste / स्वाद की परीक्षा | — | Asha is arrested for witchcraft. Lorran defends her in public. Odric demands a trial: she has to cook before the court, and poison is suspected. |
-| 10 | The Saint's Thali / संत की थाली | Six-taste thali | She cooks a perfect six-taste thali. Lorran's curse breaks and the whole hall blazes with rainbow-gold spice light. Odric's secret spice garden is exposed. **Hook for season 2:** in Odric's dungeon, an old woman is chained, the author of the recipe book, and she whispers in Hindi: "Took you long enough." |
+| 1 | Last Order / आख़िरी ऑर्डर | Vada pav (Earth) | Rohan's failing stall, the white-saree customer, his death saving a boy. He wakes up as Anand, "Khaali," at Fort Kesari. |
+| 2 | The Empty One / खाली | — | Anand sees exhausted warriors living on grey pills and spices used as festival colours. He discovers that the dabba still holds Aaji's haldi and mirch. A rakshasa raid leaves the fort hurting. |
+| 3 | First Tadka / पहला तड़का | Lal Mirch | Anand cooks chilli dal for Bhola, the bullied giant. Bhola glows crimson and lifts a boulder. It's the first proof. |
+| 4 | Bhola's Hunger / भोला की भूख | Mirch + Adrak | Pishachas attack the kitchen at night. Bhola, full of spice food, smashes them. Feeding him opens Anand's first chakra. |
+| 5 | The Poisoned Captain / ज़हरीला घाव | Haldi + Kali Mirch + Hing | Devika is dying from asura poison. Anand sneaks her a golden broth and she's healed. She's furious and suspicious. |
+| 6 | The Blind Siddha / अंधा सिद्ध | Rai acquired | Dhanu Baba teaches the six tastes and the legend of the nine spices. The dabba's nine slots glow. |
+| 7 | Grey Pills / धूसर गोलियाँ | — | A Rasayana Guild inspector bans "unlicensed prana food." Acharya Kaalnemi appears for the first time. |
+| 8 | A Thousand Plates / हज़ार थालियाँ | Akshaya Dabba awakens | A starving village after a raid. Anand feeds everyone and the dabba never empties. His second chakra opens in a huge power-up scene. |
+| 9 | First Offering / पहला भोग | Agni's prasad | Anand offers bhog at Agni's fire shrine and receives *Agni-Tadka*. He fights for the first time, barely. |
+| 10 | The Siege / घेराबंदी | — | The rakshasa general Dhumraksha attacks Fort Kesari with a beast army. |
+| 11 | War Curry / युद्ध की करी | Mirch + Rai + Haldi | Anand cooks for 300 soldiers. The army glows and turns the battle. Devika and Bhola face the general. |
+| 12 | Eat While It's Hot / गरम-गरम | Third chakra | Devika falls. For the first time Anand eats his own food, his third chakra opens, and he crushes Dhumraksha with the flaming Kadchi-Gada. **Ending:** Kaalnemi watches, the Rift pulses, a voice whispers *"…hungry…"* |
 
-## 7. Recurring Elements
-- **Cold open:** every episode starts with a 3-second sizzle shot (tadka hitting oil).
-- **Ending:** the "Recipe Card" segment, a 15-second real recipe for the episode's
-  dish. It's educational, makes good Shorts, and lets viewers cook along.
-- **Inner voice:** Asha's thoughts are always voiced by the *old* Kamla Tai
-  voice, a strong running gag and a clear identity.
+### Season 2 — "The Spice Road / मसाला मार्ग"
+A journey across Pranavarsha to find more spices, each guarded by a mythic
+being with a test, not just a fight:
+- **Kali Mirch:** the jungle of a proud **Naga queen** (a test of riddles and respect).
+- **Elaichi:** the misty cardamom hills, where Anand earns the blessing of **Vayu**.
+- **Adrak:** the underground mines of the **Yakshas**, the treasure guardians.
+- **Jeera:** the burning desert, where Anand earns the blessing of **Surya**.
+- Mirchi grows into a mount. Devika's family history is revealed. Anand opens
+  his **fourth chakra**.
+
+### Season 3 — "The Alchemist's War / रसायन युद्ध"
+- Kaalnemi engineers a famine in the capital, **Suvarnapur**, to sell more pills.
+- **Hing** is found in a cursed fortress ruled by a **Vetala**.
+- Anand feeds an entire city and opens his **fifth chakra** (mantra-cooking).
+- Kaalnemi is unmasked as a rakshasa. Dhanu Baba confronts his former student.
+
+### Season 4 — "Hunger Rising / भूख का उदय"
+- The seal breaks and **Kshudhasura** begins devouring the prana of whole regions.
+- **Kesar**, the final spice, is found on the frozen peaks of the snow-Yakshas.
+- Dhanu Baba sacrifices himself. Anand opens his **sixth chakra** and sees that
+  the demon is not evil: it is *endless hunger*.
+
+### Finale — "Chhappan Bhog / छप्पन भोग"
+- Anand cooks **Chhappan Bhog**, the traditional 56-dish offering, for all the devas.
+- Every god accepts it, **Annapurna reveals herself**, and his **seventh chakra opens**.
+  He becomes the **Annadata**, the strongest being in Pranavarsha.
+- **The final battle:** he can't destroy infinite hunger, so **he satisfies it**. As
+  in the Mahabharata, where one grain from the Akshaya Patra satisfied the sage
+  Durvasa and his disciples, Anand feeds Kshudhasura a single grain from the
+  Akshaya Dabba, given with true love. The demon's hunger ends and it becomes a
+  **Kirtimukha**, the guardian face carved over temple doors. The Rift closes.
+- **Last scene:** a small food stall in Suvarnapur. Kids line up. Anand hands
+  one a plate: *"Eat while it's hot, beta."* An old woman in a white saree smiles
+  from the crowd and vanishes.
+
+## 9. Recurring Elements
+- **Cold open:** every episode begins with a 3-second tadka sizzle.
+- **Power-up scenes:** the chakra opening shows a glowing lotus with petals
+  unfolding, in that chakra's colour. It's a consistent shot to reuse and becomes
+  a signature moment for fans.
+- **Recipe card (end of each episode, 15–20s):** the episode's real dish, with
+  a "traditionally used for…" spice fact. It's educational, makes good Shorts,
+  and sets the channel apart.
+- **Aaji flashbacks:** short warm memories of Kamla teaching Rohan, which he
+  finally understands in Pranavarsha. They carry the emotional core.
+
+## 10. Production Notes
+- **Battles are the hardest thing to animate with AI.** Use dynamic still
+  frames, impact frames, speed lines, camera shake, and short 2–3 second clips.
+  Many anime fights work this way too.
+- **Food shots and glowing spice magic are the easiest and most striking.** Use
+  them generously.
+- **Keep the main cast consistent:** train LoRAs for Anand, Devika, Bhola and
+  Mirchi first.

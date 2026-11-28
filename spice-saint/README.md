@@ -1,20 +1,18 @@
-# The Spice Saint / मसाला संत
+# RASA: The Spice Warrior / रस: मसाला योद्धा
 
-Original isekai anime series made with AI, in English and Hindi.
+Original isekai battle anime made with AI, in English and Hindi, based on Indian mythology.
 
-**Logline:** A 70-year-old street-food cook from Mumbai dies at her stall and is
-reborn as a 10-year-old kitchen girl in a kingdom where food has never been
-seasoned. Her cooking turns out to be magic, and that makes her dangerous.
+**Logline:** A failed Mumbai street-food cook is reborn in a world of spirit
+warriors and demons, where nobody knows that spices hold power, and he becomes
+the strongest being in that world by feeding people.
 
 ## Files
 | File | Contents |
 |---|---|
-| [01-story-bible.md](01-story-bible.md) | World, magic system, characters with design prompts, art style, 10-episode season arc |
-| [02-pilot-script.md](02-pilot-script.md) | 60-second pilot: EN + HI dialogue, shot list, image/video prompts |
-| [03-production-mac.md](03-production-mac.md) | Tool setup on a Mac, the step-by-step pipeline, costs |
-| [04-episode-01-script.md](04-episode-01-script.md) | Full Episode 1 script (~3 min, 40 shots + recipe card), EN + HI, all prompts |
+| [01-story-bible.md](01-story-bible.md) | World, three-layer power system (spices, annadaan, prasad), seven-chakra ranking, cast with design prompts, art style, Season 1 episode list, Seasons 2–5 arc |
+| [03-production-mac.md](03-production-mac.md) | Tool setup on a Mac (M4), the step-by-step pipeline, costs |
+| [archive/](archive/) | Version 1 scripts (Asha / Velmora), replaced |
 
 ## Format
-- Season 1: 10 episodes, 2–3 minutes each, plus a 60-second Short cut of each.
-- Two uploads per episode: English channel/track and Hindi channel/track
-  (or one video with YouTube multi-language audio tracks).
+- Season 1: 12 episodes, 3–5 minutes each, plus Shorts cuts.
+- English and Hindi versions of every episode.
