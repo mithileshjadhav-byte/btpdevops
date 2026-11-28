@@ -12,6 +12,7 @@ the world to its strongest warrior.
 |---|---|
 | [01-story-bible.md](01-story-bible.md) | World intro, cosmology and map, native power system (Diksha, five elements, chakras), the spice taboo, Anand's three paths (Vish, Rasa, Prasad), cast with design prompts, art style, Season 1 episode list, Seasons 2–5 arc |
 | [03-production-mac.md](03-production-mac.md) | Tool setup on a Mac (M4), the step-by-step pipeline, costs |
+| [04-episode-01-script.md](04-episode-01-script.md) | Episode 1 full script: ~10 min, ~120 shots, EN + HI, all prompts |
 | [archive/](archive/) | Version 1 scripts (Asha / Velmora), replaced |
 
 ## Format
