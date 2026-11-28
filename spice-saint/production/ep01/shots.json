@@ -1,0 +1,1533 @@
+[
+ {
+  "id": "C1",
+  "dur": 4,
+  "type": "ECU",
+  "palette": "PRANAVARSHA",
+  "motion": "the flames roar",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "They say you only die once.",
+    "hi": "कहते हैं, मौत एक बार आती है।"
+   }
+  ],
+  "desc": "extreme close-up of roaring orange funeral pyre flames, wood logs, sparks rising into a colourful dawn sky",
+  "prompt": "extreme close-up of roaring orange funeral pyre flames, wood logs, sparks rising into a colourful dawn sky, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "C2",
+  "dur": 3,
+  "type": "ECU",
+  "palette": null,
+  "motion": "the eyes snap open",
+  "panel": "",
+  "lines": [],
+  "desc": "extreme close-up of a boy's eyes snapping open amid flames, reflecting fire, shock",
+  "prompt": "extreme close-up of a boy's eyes snapping open amid flames, reflecting fire, shock, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "C3",
+  "dur": 3,
+  "type": "Medium",
+  "palette": null,
+  "motion": "a golden flare. *In the edit: the System panel glitches in for 6 frames, showing \"SYSTEM—\"*",
+  "panel": "",
+  "lines": [],
+  "desc": "golden glowing light flaring from a steel spice box clutched in a boy's hand among the flames",
+  "prompt": "golden glowing light flaring from a steel spice box clutched in a boy's hand among the flames, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "C4",
+  "dur": 5,
+  "type": "Black",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "…Nobody told me what comes after.",
+    "hi": "…किसी ने नहीं बताया, उसके बाद क्या आता है।"
+   }
+  ],
+  "prompt": "",
+  "desc": ""
+ },
+ {
+  "id": "C5",
+  "dur": 5,
+  "type": "Title sting",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "single red chilli falling into glowing oil, explosion of golden spice light",
+  "prompt": "single red chilli falling into glowing oil, explosion of golden spice light, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP1",
+  "dur": 4,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "Mustard seeds bursting in slow motion, forming the shape of a lotus",
+  "prompt": "Mustard seeds bursting in slow motion, forming the shape of a lotus, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP2",
+  "dur": 4,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "Anand running across a flowering valley, spice colours trailing behind him",
+  "prompt": "Anand running across a flowering valley, spice colours trailing behind him, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP3",
+  "dur": 4,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "Devika's spear slashing through wind, Bhola smashing the ground",
+  "prompt": "Devika's spear slashing through wind, Bhola smashing the ground, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP4",
+  "dur": 4,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "Mirchi the Yali cub leaping through red chilli trees",
+  "prompt": "Mirchi the Yali cub leaping through red chilli trees, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP5",
+  "dur": 4,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "The spice box opening, nine glowing slots spinning",
+  "prompt": "The spice box opening, nine glowing slots spinning, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP6",
+  "dur": 4,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "The silhouettes of the devas in the clouds, the Bhog Altar glowing",
+  "prompt": "The silhouettes of the devas in the clouds, the Bhog Altar glowing, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP7",
+  "dur": 3,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "The Patala Rift and the shadow of a colossal mouth",
+  "prompt": "The Patala Rift and the shadow of a colossal mouth, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "OP8",
+  "dur": 3,
+  "type": "Opening title",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "Anand with the flaming ladle-mace and the Neel-Rekha glowing; title logo",
+  "prompt": "Anand with the flaming ladle-mace and the Neel-Rekha glowing; title logo, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A1",
+  "dur": 4,
+  "type": "Wide",
+  "palette": "MUMBAI-NOW",
+  "motion": "slow push-in",
+  "panel": "",
+  "lines": [],
+  "desc": "small vada pav street stall on a busy Dadar corner at dusk, blue tarp roof, hanging lantern, faded hand-painted sign, light rain, people rushing past without stopping",
+  "prompt": "small vada pav street stall on a busy Dadar corner at dusk, blue tarp roof, hanging lantern, faded hand-painted sign, light rain, people rushing past without stopping, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A2",
+  "dur": 3,
+  "type": "ECU",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "black smoking vada pav fritters in a wok of dark oil, burnt, smoke rising",
+  "prompt": "black smoking vada pav fritters in a wok of dark oil, burnt, smoke rising, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A3",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "Again?!",
+    "hi": "फिर से?!"
+   }
+  ],
+  "desc": "[ROHAN] waving smoke away from a wok with a newspaper, coughing, annoyed",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers waving smoke away from a wok with a newspaper, coughing, annoyed, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A4",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "PANDU",
+    "note": "",
+    "en": "Your Aaji's vada had soul. Yours has charcoal.",
+    "hi": "तेरी आजी के वड़े में जान थी। तेरे में कोयला है।"
+   }
+  ],
+  "desc": "[PANDU] leaning on the stall counter laughing, holding a burnt vada pav, [ROHAN] glaring",
+  "prompt": "cheerful Indian taxi driver, 40s, thick mustache, khaki uniform, round belly leaning on the stall counter laughing, holding a burnt vada pav, Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers glaring, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A5",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "Charcoal's good for digestion, Pandu bhau.",
+    "hi": "कोयला हाज़मे के लिए अच्छा होता है, पांडू भाऊ।"
+   }
+  ],
+  "desc": "[ROHAN] forcing a sarcastic smile",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers forcing a sarcastic smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A7",
+  "dur": 5,
+  "type": "Medium, low angle",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "SHETTY",
+    "note": "",
+    "en": "Rent. Three months. By the end of this month, this stall is gone.",
+    "hi": "किराया। तीन महीने का। महीने के आख़िर तक ये ठेला ख़ाली।"
+   }
+  ],
+  "desc": "[SHETTY] under a black umbrella at the stall, tapping a gold watch, smug, rain, neon light",
+  "prompt": "plump Indian landlord, 50s, gold chain, white shirt, oiled hair, umbrella, smug expression under a black umbrella at the stall, tapping a gold watch, smug, rain, neon light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A8",
+  "dur": 3,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ROHAN] gripping the counter, jaw tight, rain dripping from the tarp",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers gripping the counter, jaw tight, rain dripping from the tarp, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A10",
+  "dur": 5,
+  "type": "ECU",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "Fifty years, Aaji ran this stall. It took me eight months to kill it.",
+    "hi": "पचास साल आजी ने ये ठेला चलाया। मुझे इसे डुबाने में बस आठ महीने लगे।"
+   }
+  ],
+  "desc": "close-up of an old faded photo taped to a pole: a smiling old Indian woman in a green saree at the same street stall, rain drops on the photo",
+  "prompt": "close-up of an old faded photo taped to a pole: a smiling old Indian woman in a green saree at the same street stall, rain drops on the photo, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A11",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "the drop runs down the lid · *transition: a ripple dissolves to the flashback*",
+  "panel": "",
+  "lines": [],
+  "desc": "old round steel spice box (masala dabba) closed on a shelf, dusty, a single drop of rain on its lid",
+  "prompt": "old round steel spice box (masala dabba) closed on a shelf, dusty, a single drop of rain on its lid, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A12",
+  "dur": 3,
+  "type": "Wide",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "same street stall in bright afternoon sun years ago, freshly painted, crowd of happy customers, [AAJI] frying vadas confidently",
+  "prompt": "same street stall in bright afternoon sun years ago, freshly painted, crowd of happy customers, 70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines frying vadas confidently, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A13",
+  "dur": 5,
+  "type": "ECU",
+  "palette": "FLASHBACK",
+  "motion": "the seeds pop and dance",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "",
+    "en": "Rohan! Come, watch. When the mustard seeds dance — that's the moment.",
+    "hi": "रोहन! आ, देख। जब राई नाचने लगे — वही सही वक़्त है।"
+   }
+  ],
+  "desc": "old wrinkled hands with steel bangles dropping black mustard seeds into hot oil, seeds bursting and dancing, curry leaves, golden light",
+  "prompt": "old wrinkled hands with steel bangles dropping black mustard seeds into hot oil, seeds bursting and dancing, curry leaves, golden light, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A14",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "TEEN ROHAN",
+    "note": "",
+    "en": "Aaji, who cooks anymore? There's an app for that.",
+    "hi": "आजी, आजकल कौन खाना बनाता है? ऐप है ना।"
+   }
+  ],
+  "desc": "[TEEN ROHAN] sitting on a stool behind the stall, scrolling his phone, not looking up",
+  "prompt": "Indian teenage boy, 16, messy black hair, warm brown skin, earphones, looking at smartphone, bored expression, t-shirt and shorts sitting on a stool behind the stall, scrolling his phone, not looking up, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A15",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "",
+    "en": "Food doesn't just fill the stomach, beta. It fills the soul.",
+    "hi": "खाना सिर्फ़ पेट नहीं भरता, बेटा। जान भरता है।"
+   }
+  ],
+  "desc": "[AAJI] laughing and flicking water from her fingers at [TEEN ROHAN], who flinches",
+  "prompt": "70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines laughing and flicking water from her fingers at Indian teenage boy, 16, messy black hair, warm brown skin, earphones, looking at smartphone, bored expression, t-shirt and shorts, who flinches, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A16",
+  "dur": 6,
+  "type": "Close-up",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "",
+    "en": "Spice is poison in a careless hand… and medicine in a loving one.",
+    "hi": "लापरवाह हाथ में मसाला ज़हर है… और प्यार भरे हाथ में दवा।"
+   }
+  ],
+  "desc": "[AAJI] holding up a single red chilli between two fingers, eyes serious behind her glasses, golden backlight",
+  "prompt": "70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines holding up a single red chilli between two fingers, eyes serious behind her glasses, golden backlight, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A18",
+  "dur": 3,
+  "type": "Wide",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "dim hospital ward at night, [AAJI] small and frail in a hospital bed, a drip, [ROHAN] (age 23) sitting beside her, the steel spice box on the blanket",
+  "prompt": "dim hospital ward at night, 70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines small and frail in a hospital bed, a drip, Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers (age 23) sitting beside her, the steel spice box on the blanket, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, colder light, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A19",
+  "dur": 6,
+  "type": "Close-up",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "weak",
+    "en": "Don't let it close, beta. Keep feeding them.",
+    "hi": "इसे बंद मत होने देना, बेटा। लोगों को खिलाते रहना।"
+   }
+  ],
+  "desc": "frail old hands pressing a round steel spice box into a young man's hands",
+  "prompt": "frail old hands pressing a round steel spice box into a young man's hands, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A20",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "I'll learn, Aaji. I promise.",
+    "hi": "मैं सीखूँगा, आजी। वादा।"
+   }
+  ],
+  "desc": "[ROHAN] crying, holding her hand",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers crying, holding her hand, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A21",
+  "dur": 4,
+  "type": "ECU",
+  "palette": "FLASHBACK",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "I never did.",
+    "hi": "कभी नहीं सीखा।"
+   }
+  ],
+  "desc": "heart monitor screen showing a flat line, soft focus",
+  "prompt": "heart monitor screen showing a flat line, soft focus, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A23",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ROHAN] taping a handwritten cardboard sign onto the stall, rain getting heavier, dejected",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers taping a handwritten cardboard sign onto the stall, rain getting heavier, dejected, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A24",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "CHINTU",
+    "note": "",
+    "en": "Rohan dada… any burnt ones left?",
+    "hi": "रोहन दादा… जले हुए बचे हैं क्या?"
+   }
+  ],
+  "desc": "[CHINTU] running up to the stall in the rain holding newspapers over his head, smiling hopefully",
+  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes running up to the stall in the rain holding newspapers over his head, smiling hopefully, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A25",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "They're *all* burnt, genius. Take two.",
+    "hi": "सब जले हुए हैं, होशियार। दो ले ले।"
+   }
+  ],
+  "desc": "[ROHAN] sighing, a small reluctant smile",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers sighing, a small reluctant smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A26",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "CHINTU",
+    "note": "",
+    "en": "Thank you, dada!",
+    "hi": "थैंक्यू, दादा!"
+   }
+  ],
+  "desc": "[CHINTU] grinning, hugging two wrapped vada pavs, running off into the rain",
+  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes grinning, hugging two wrapped vada pavs, running off into the rain, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A27",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "Last one. My dinner. My only meal today.",
+    "hi": "आख़िरी वाला। मेरा डिनर। आज का पहला और आख़िरी खाना।"
+   }
+  ],
+  "desc": "[ROHAN] sitting on a plastic stool, holding the last fresh golden vada pav, steam rising, his stomach visibly growling, comedic",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers sitting on a plastic stool, holding the last fresh golden vada pav, steam rising, his stomach visibly growling, comedic, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A28",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "WHITE SAREE WOMAN",
+    "note": "",
+    "en": "Son… I haven't eaten in three days.",
+    "hi": "बेटा… तीन दिन से कुछ नहीं खाया।"
+   }
+  ],
+  "desc": "[WHITE SAREE WOMAN] standing silently at the stall counter in the rain, face hidden, no umbrella but somehow dry",
+  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious standing silently at the stall counter in the rain, face hidden, no umbrella but somehow dry, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A29",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ROHAN] looking at the vada pav in his hand, then at the old woman, hesitating",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers looking at the vada pav in his hand, then at the old woman, hesitating, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A31",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "Eat while it's hot, Amma.",
+    "hi": "गरम-गरम खा लो, अम्मा।"
+   }
+  ],
+  "desc": "[ROHAN] standing and holding out the vada pav with both hands to the old woman, gentle smile",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers standing and holding out the vada pav with both hands to the old woman, gentle smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A32",
+  "dur": 5,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "the steam curls into a faint lotus shape",
+  "panel": "",
+  "lines": [],
+  "desc": "thin wrinkled hands breaking a vada pav, steam rising in golden light, warm glow despite the rain",
+  "prompt": "thin wrinkled hands breaking a vada pav, steam rising in golden light, warm glow despite the rain, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A33",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "WHITE SAREE WOMAN",
+    "note": "",
+    "en": "Your Aaji fed this city for fifty years.",
+    "hi": "तेरी आजी ने पचास साल इस शहर का पेट भरा।"
+   }
+  ],
+  "desc": "[WHITE SAREE WOMAN] eating, face still hidden, only a peaceful smile visible",
+  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious eating, face still hidden, only a peaceful smile visible, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A34",
+  "dur": 3,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "You… knew her?",
+    "hi": "आप… उन्हें जानती थीं?"
+   }
+  ],
+  "desc": "[ROHAN] surprised",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers surprised, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A35",
+  "dur": 5,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "WHITE SAREE WOMAN",
+    "note": "",
+    "en": "Now let's see what *you* can do.",
+    "hi": "अब देखते हैं, *तू* क्या कर सकता है।"
+   }
+  ],
+  "desc": "[WHITE SAREE WOMAN] leaning slightly forward, only her smiling lips visible under the shadow of the saree",
+  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious leaning slightly forward, only her smiling lips visible under the shadow of the saree, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A37",
+  "dur": 5,
+  "type": "ECU",
+  "palette": "MUMBAI-NOW",
+  "motion": "a soft golden pulse",
+  "panel": "",
+  "lines": [],
+  "desc": "a single grain of rice on a wet wooden counter glowing with soft golden light",
+  "prompt": "a single grain of rice on a wet wooden counter glowing with soft golden light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A38",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "Amma…?",
+    "hi": "अम्मा…?"
+   }
+  ],
+  "desc": "[ROHAN] looking up; the counter in front of him is empty, nobody there, rain pouring",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers looking up; the counter in front of him is empty, nobody there, rain pouring, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A39",
+  "dur": 5,
+  "type": "Wide",
+  "palette": "MUMBAI-NOW",
+  "motion": "the lights go out one by one down the street",
+  "panel": "",
+  "lines": [],
+  "desc": "Mumbai street at night suddenly plunged into darkness, every neon sign and street lamp going out in a wave, heavy rain, only lightning lighting the scene",
+  "prompt": "Mumbai street at night suddenly plunged into darkness, every neon sign and street lamp going out in a wave, heavy rain, only lightning lighting the scene, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "A40",
+  "dur": 5,
+  "type": "Wide, high angle",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "…Chintu.",
+    "hi": "…चिंटू।"
+   }
+  ],
+  "desc": "flooded Mumbai street in torrential rain at night, water rising to knee height, people wading, a distant flood siren, lightning",
+  "prompt": "flooded Mumbai street in torrential rain at night, water rising to knee height, people wading, a distant flood siren, lightning, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B1",
+  "dur": 4,
+  "type": "Wide",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "flooded street intersection at night, knee-deep water, [CHINTU] stranded on a road divider clutching his newspapers, crying",
+  "prompt": "flooded street intersection at night, knee-deep water, skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes stranded on a road divider clutching his newspapers, crying, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B3",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "a broken electric pole leaning, a snapped power cable sparking violently above flood water, lightning",
+  "prompt": "a broken electric pole leaning, a snapped power cable sparking violently above flood water, lightning, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B4",
+  "dur": 3,
+  "type": "ECU",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "sparking power cable falling towards dark flood water, slow motion",
+  "prompt": "sparking power cable falling towards dark flood water, slow motion, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B5",
+  "dur": 3,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN",
+    "note": "",
+    "en": "Chintu! DON'T MOVE!",
+    "hi": "चिंटू! हिलना मत!"
+   }
+  ],
+  "desc": "[ROHAN] eyes wide, shouting",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers eyes wide, shouting, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B6",
+  "dur": 4,
+  "type": "Medium, action",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ROHAN] lunging through the water and shoving [CHINTU] up onto a high wooden handcart, motion blur, splash",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers lunging through the water and shoving skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes up onto a high wooden handcart, motion blur, splash, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B7",
+  "dur": 3,
+  "type": "Wide",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "the sparking cable hitting the flood water right where [ROHAN] stands, blinding blue-white electric flash",
+  "prompt": "the sparking cable hitting the flood water right where Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers stands, blinding blue-white electric flash, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B8",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "CHINTU",
+    "note": "",
+    "en": "DADA!",
+    "hi": "दादा!"
+   }
+  ],
+  "desc": "[CHINTU] safe on the handcart, screaming, reaching out, lit by blue electric light",
+  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes safe on the handcart, screaming, reaching out, lit by blue electric light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B9",
+  "dur": 5,
+  "type": "ECU, slow motion",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "a hand clutching a round steel spice box sinking into dark water, tiny bubbles, faint golden light glowing from the box",
+  "prompt": "a hand clutching a round steel spice box sinking into dark water, tiny bubbles, faint golden light glowing from the box, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B10",
+  "dur": 5,
+  "type": "Close-up",
+  "palette": "MUMBAI-NOW",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ROHAN] underwater, eyes half-closed, peaceful, hair floating, a faint golden glow on his face",
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers underwater, eyes half-closed, peaceful, hair floating, a faint golden glow on his face, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B12",
+  "dur": 5,
+  "type": "Wide",
+  "palette": "VOID",
+  "motion": "a slow fall, the spice galaxies swirling",
+  "panel": "",
+  "lines": [],
+  "desc": "a young man in a grey t-shirt falling slowly through a cosmic void of swirling coloured spice galaxies, red chilli stars, golden turmeric nebulae, black mustard-seed constellations",
+  "prompt": "a young man in a grey t-shirt falling slowly through a cosmic void of swirling coloured spice galaxies, red chilli stars, golden turmeric nebulae, black mustard-seed constellations, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B13",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "VOID",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "the steel spice box floating beside the falling young man, opening slightly, golden light pouring out, nine glowing points of coloured light circling it",
+  "prompt": "the steel spice box floating beside the falling young man, opening slightly, golden light pouring out, nine glowing points of coloured light circling it, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B14",
+  "dur": 5,
+  "type": "Wide",
+  "palette": "VOID",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "WHITE SAREE WOMAN",
+    "note": "echoing",
+    "en": "They are starving, beta… and so are we. Go… feed them.",
+    "hi": "वो लोग भूखे हैं, बेटा… और हम भी। जा… उन्हें खिला।"
+   }
+  ],
+  "desc": "far away in the cosmic void, a giant silhouette of an old woman in a white saree, faceless, made of soft golden light, holding a single glowing grain of rice in her palm",
+  "prompt": "far away in the cosmic void, a giant silhouette of an old woman in a white saree, faceless, made of soft golden light, holding a single glowing grain of rice in her palm, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B15",
+  "dur": 4,
+  "type": "ECU",
+  "palette": "VOID",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "a single glowing grain of rice falling into the steel spice box, blinding golden flash",
+  "prompt": "a single glowing grain of rice falling into the steel spice box, blinding golden flash, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B16",
+  "dur": 5,
+  "type": "Establishing",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, painted temple towers, floating temple islands in a pink and gold sky, a distant stone fortress",
+  "prompt": "cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, painted temple towers, floating temple islands in a pink and gold sky, a distant stone fortress, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B17",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "a wooden funeral pyre with a boy's body wrapped in white cloth, marigold garlands, a few mourners in simple colourful clothes, a priest raising a burning torch",
+  "prompt": "a wooden funeral pyre with a boy's body wrapped in white cloth, marigold garlands, a few mourners in simple colourful clothes, a priest raising a burning torch, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B18",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "BHOLA",
+    "note": "",
+    "en": "Anand… who's going to eat with me now…",
+    "hi": "आनंद… अब मेरे साथ खाना कौन खाएगा…"
+   }
+  ],
+  "desc": "[BHOLA] kneeling by the pyre, sobbing loudly, huge shoulders shaking, holding a bowl of food",
+  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful kneeling by the pyre, sobbing loudly, huge shoulders shaking, holding a bowl of food, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B19",
+  "dur": 5,
+  "type": "Wide, background",
+  "palette": "PRANAVARSHA",
+  "motion": "she turns her horse and rides away",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "DEVIKA",
+    "note": "",
+    "en": "Another fever death. The frontier eats the weak.",
+    "hi": "बुख़ार से एक और मौत। सरहद कमज़ोरों को निगल जाती है।"
+   }
+  ],
+  "desc": "[DEVIKA] on a white horse on a ridge above the ghat, crimson armor, glancing down coldly, other armored riders behind her",
+  "prompt": "anime girl, 17 years old, warrior, fair-brown skin, long black hair in a high braid with gold rings, sharp eyes, crimson and gold armor with lotus motifs, long spear crackling with wind, serious proud expression on a white horse on a ridge above the ghat, crimson armor, glancing down coldly, other armored riders behind her, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B20",
+  "dur": 3,
+  "type": "Close-up",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "burning torch touching the base of the pyre, flames catching",
+  "prompt": "burning torch touching the base of the pyre, flames catching, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B21",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "flames rising up the funeral pyre, marigolds catching fire",
+  "prompt": "flames rising up the funeral pyre, marigolds catching fire, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B22",
+  "dur": 3,
+  "type": "ECU",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "a boy's eyes snapping open amid flames",
+  "prompt": "a boy's eyes snapping open amid flames, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B23",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN/ANAND",
+    "note": "",
+    "en": "HOT HOT HOT HOT—",
+    "hi": "गरम गरम गरम गरम—"
+   }
+  ],
+  "desc": "[ANAND] sitting bolt upright on the burning pyre, white cloth falling away, panicking, flames all around, comedic horror",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin sitting bolt upright on the burning pyre, white cloth falling away, panicking, flames all around, comedic horror, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B24",
+  "dur": 3,
+  "type": "Close-up",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "a round steel spice box in his hand, glowing golden",
+  "prompt": "a round steel spice box in his hand, glowing golden, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B25",
+  "dur": 6,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "AKSHAYA SYSTEM ACTIVATED / अक्षय सिस्टम सक्रिय",
+  "lines": [
+   {
+    "speaker": "SYSTEM",
+    "note": "Aaji's voice",
+    "en": "Akshaya System activated.",
+    "hi": "अक्षय सिस्टम सक्रिय।"
+   }
+  ],
+  "is_panel": true,
+  "desc": "[ANAND] frozen in shock on the pyre, golden light reflected on his face, flames around him",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin frozen in shock on the pyre, golden light reflected on his face, flames around him, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, PANEL, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B26",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "QUEST: Get off the pyre · Time limit: 10 seconds · 9… 8…",
+  "lines": [
+   {
+    "speaker": "SYSTEM",
+    "note": "",
+    "en": "Quest: get off the pyre. Time limit: ten seconds.",
+    "hi": "क्वेस्ट: चिता से उतरो। समय सीमा: दस सेकंड।"
+   },
+   {
+    "speaker": "ROHAN/ANAND",
+    "note": "",
+    "en": "A *QUEST?!*",
+    "hi": "*क्वेस्ट?!*"
+   }
+  ],
+  "is_panel": true,
+  "prompt": "",
+  "desc": ""
+ },
+ {
+  "id": "B27",
+  "dur": 4,
+  "type": "Action",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "3… 2… → ✓",
+  "lines": [],
+  "desc": "[ANAND] rolling off the burning pyre and tumbling down onto wet riverbank mud, sparks flying, comedic",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin rolling off the burning pyre and tumbling down onto wet riverbank mud, sparks flying, comedic, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B28",
+  "dur": 4,
+  "type": "Wide",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "MOURNERS",
+    "note": "",
+    "en": "PISHACHA!",
+    "hi": "पिशाच!"
+   }
+  ],
+  "desc": "mourners screaming and running away in terror, the priest dropping his torch, a boy covered in mud and ash rising beside the burning pyre",
+  "prompt": "mourners screaming and running away in terror, the priest dropping his torch, a boy covered in mud and ash rising beside the burning pyre, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B29",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[BHOLA] staring with his mouth open, bowl of food falling from his hands",
+  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful staring with his mouth open, bowl of food falling from his hands, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B30",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "BHOLA",
+    "note": "",
+    "en": "ANAND! You're ALIVE!",
+    "hi": "आनंद! तू ज़िंदा है!"
+   },
+   {
+    "speaker": "ROHAN/ANAND",
+    "note": "squished",
+    "en": "Who… is… Anand?!",
+    "hi": "आनंद… कौन… है?!"
+   }
+  ],
+  "desc": "[BHOLA] crushing [ANAND] in a giant bear hug, crying happy tears, [ANAND]'s legs dangling, comedic",
+  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful crushing anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin in a giant bear hug, crying happy tears, anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's legs dangling, comedic, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B31",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "BHOLA",
+    "note": "",
+    "en": "You were dead a whole day! The fever took you!",
+    "hi": "तू पूरा एक दिन मरा पड़ा था! बुख़ार ले गया था तुझे!"
+   }
+  ],
+  "desc": "[BHOLA] holding [ANAND] by the shoulders, worried",
+  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful holding anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin by the shoulders, worried, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B32",
+  "dur": 7,
+  "type": "Wide — the reveal",
+  "palette": "PRANAVARSHA",
+  "motion": "a slow crane up and pan across the sky",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "This… isn't Mumbai.",
+    "hi": "ये… मुंबई नहीं है।"
+   }
+  ],
+  "desc": "a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating temple islands with waterfalls, giant glowing lotus flowers on the river, painted temple towers, two pale moons in the pink-gold dawn",
+  "prompt": "a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating temple islands with waterfalls, giant glowing lotus flowers on the river, painted temple towers, two pale moons in the pink-gold dawn, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B33",
+  "dur": 5,
+  "type": "Wide",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "far on the horizon, a vast glowing red crack in the earth with dark smoke rising from it, ominous against the colourful sky, a stone fortress before it",
+  "prompt": "far on the horizon, a vast glowing red crack in the earth with dark smoke rising from it, ominous against the colourful sky, a stone fortress before it, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B34",
+  "dur": 4,
+  "type": "Close-up",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ANAND] kneeling at the river's edge, looking at his reflection in the water",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin kneeling at the river's edge, looking at his reflection in the water, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B35",
+  "dur": 5,
+  "type": "ECU",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "And this… isn't my face.",
+    "hi": "और ये… मेरा चेहरा नहीं है।"
+   }
+  ],
+  "desc": "reflection in rippling water of a 16-year-old boy's face, warm brown skin, messy black hair, shocked expression",
+  "prompt": "reflection in rippling water of a 16-year-old boy's face, warm brown skin, messy black hair, shocked expression, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B35b",
+  "dur": 3,
+  "type": "Memory flash",
+  "palette": "FLASHBACK",
+  "motion": "a flicker, like an old film burning",
+  "panel": "",
+  "lines": [],
+  "desc": "warm faded memory of two small boys, one huge and chubby, one skinny, sharing a single roti on the stone steps of a colourful fortress, laughing",
+  "prompt": "warm faded memory of two small boys, one huge and chubby, one skinny, sharing a single roti on the stone steps of a colourful fortress, laughing, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, flickering, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B35c",
+  "dur": 3,
+  "type": "Close-up",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "…Whose memory was that?",
+    "hi": "…ये किसकी याद थी?"
+   }
+  ],
+  "desc": "[ANAND] clutching his head, confused",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin clutching his head, confused, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B36",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "QUEST COMPLETE ✓ · Reward: STATUS unlocked",
+  "lines": [
+   {
+    "speaker": "SYSTEM",
+    "note": "",
+    "en": "Quest complete. Reward: Status unlocked.",
+    "hi": "क्वेस्ट पूरा। इनाम: स्टेटस खुला।"
+   }
+  ],
+  "is_panel": true,
+  "prompt": "",
+  "desc": ""
+ },
+ {
+  "id": "B37",
+  "dur": 8,
+  "type": "Close-up",
+  "palette": "PRANAVARSHA",
+  "motion": "the locked tab pulses gold",
+  "panel": "── STATUS ──\nName:      Anand  (Rohan Kale)\nAge:       16\nPrana:     0\nChakra:    —\nAffinity:  ???\n───────────\n[ Quests ✓ ]\n[ 🔒 Bhog Altar — Offer to the gods ]   ← glowing, pulsing\n",
+  "lines": [],
+  "is_panel": true,
+  "desc": "[ANAND] sitting on the riverbank staring at the glowing steel spice box in his lap, golden light on his face",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin sitting on the riverbank staring at the glowing steel spice box in his lap, golden light on his face, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, PANEL, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B38",
+  "dur": 5,
+  "type": "ECU",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "🔒 LOCKED",
+  "lines": [
+   {
+    "speaker": "SYSTEM",
+    "note": "",
+    "en": "Welcome, beta.",
+    "hi": "स्वागत है, बेटा।"
+   }
+  ],
+  "desc": "[ANAND]'s finger reaching towards a glowing golden lock icon floating in the air",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's finger reaching towards a glowing golden lock icon floating in the air, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B39",
+  "dur": 4,
+  "type": "ECU",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN/ANAND",
+    "note": "whisper",
+    "en": "…Aaji?",
+    "hi": "…आजी?"
+   }
+  ],
+  "desc": "[ANAND]'s eyes going wide, tears welling up",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's eyes going wide, tears welling up, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B40",
+  "dur": 4,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "BHOLA",
+    "note": "",
+    "en": "Who are you talking to?",
+    "hi": "किससे बात कर रहा है?"
+   }
+  ],
+  "desc": "[BHOLA] tilting his head, confused, looking around",
+  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful tilting his head, confused, looking around, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B41",
+  "dur": 5,
+  "type": "Medium",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN/ANAND",
+    "note": "",
+    "en": "Nobody. …Bhola, right? Is there anything to eat around here?",
+    "hi": "किसी से नहीं। …भोला, है ना? यहाँ कुछ खाने को मिलेगा?"
+   }
+  ],
+  "desc": "[ANAND] hugging the steel spice box to his chest, wiping tears and smiling up at [BHOLA]",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin hugging the steel spice box to his chest, wiping tears and smiling up at anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B42",
+  "dur": 5,
+  "type": "Wide",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "BHOLA",
+    "note": "",
+    "en": "Finally, you're talking sense!",
+    "hi": "आख़िरकार, समझदारी की बात की!"
+   }
+  ],
+  "desc": "[BHOLA] beaming and pulling [ANAND] up by the arm, the two walking up the riverbank towards the distant colourful fortress at sunrise",
+  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful beaming and pulling anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin up by the arm, the two walking up the riverbank towards the distant colourful fortress at sunrise, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "B43",
+  "dur": 4,
+  "type": "ECU — final shot",
+  "palette": "PRANAVARSHA",
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "the steel spice box at his hip, a faint golden glow leaking from under its lid",
+  "prompt": "the steel spice box at his hip, a faint golden glow leaking from under its lid, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "R1",
+  "dur": 13,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "",
+    "en": "Mash four boiled potatoes. In hot oil, let mustard seeds dance, then add curry leaves and a green chilli–ginger–garlic paste. Turmeric, salt, coriander — mix!",
+    "hi": "चार उबले आलू मसल लो। गरम तेल में राई नचाओ, फिर करी पत्ता और हरी मिर्च-अदरक-लहसुन का पेस्ट। हल्दी, नमक, हरा धनिया — मिला दो!"
+   }
+  ],
+  "desc": "flat cute anime illustration of boiled potatoes, green chillies, ginger, garlic, curry leaves, mustard seeds, turmeric on a wooden table",
+  "prompt": "flat cute anime illustration of boiled potatoes, green chillies, ginger, garlic, curry leaves, mustard seeds, turmeric on a wooden table",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "R2",
+  "dur": 13,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "",
+    "en": "Roll into balls, dip in gram-flour batter with turmeric and a pinch of soda, and fry till golden.",
+    "hi": "गोले बनाओ, हल्दी और चुटकी भर सोडा वाले बेसन के घोल में डुबोकर सुनहरा होने तक तलो।"
+   }
+  ],
+  "desc": "flat cute anime illustration of potato balls dipped in yellow gram flour batter, frying golden in a wok",
+  "prompt": "flat cute anime illustration of potato balls dipped in yellow gram flour batter, frying golden in a wok",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "R3",
+  "dur": 14,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "AAJI",
+    "note": "",
+    "en": "Fun fact: turmeric has been used in Indian kitchens for thousands of years and is still studied today. Now — eat while it's hot!",
+    "hi": "मज़ेदार बात: हल्दी हज़ारों साल से भारतीय रसोई में इस्तेमाल होती आई है, और आज भी उस पर शोध होता है। अब — गरम-गरम खाओ!"
+   }
+  ],
+  "desc": "flat cute anime illustration of a finished vada pav with red dry garlic chutney and a fried green chilli, steam, cozy",
+  "prompt": "flat cute anime illustration of a finished vada pav with red dry garlic chutney and a fried green chilli, steam, cozy",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "P1",
+  "dur": 4,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "colourful festival crowd throwing clouds of yellow and red powder",
+  "prompt": "colourful festival crowd throwing clouds of yellow and red powder, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "P2",
+  "dur": 4,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "armored guard shouting and pointing, alarmed",
+  "prompt": "armored guard shouting and pointing, alarmed, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "P3",
+  "dur": 4,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "desc": "[ANAND] staring at yellow turmeric powder on his palms, shocked",
+  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin staring at yellow turmeric powder on his palms, shocked, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "P4",
+  "dur": 4,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [
+   {
+    "speaker": "ROHAN (V.O.)",
+    "note": "",
+    "en": "Next time on RASA: a world where spices are poison… and a boy who's about to eat them. Episode 2 — Pranavarsha.",
+    "hi": "अगली बार, रस में: एक दुनिया जहाँ मसाले ज़हर हैं… और एक लड़का जो उन्हें खाने वाला है। एपिसोड 2 — प्राणवर्ष।"
+   }
+  ],
+  "desc": "a glowing stone pillar turning pitch black",
+  "prompt": "a glowing stone pillar turning pitch black, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
+  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+ },
+ {
+  "id": "P5",
+  "dur": 4,
+  "type": "",
+  "palette": null,
+  "motion": "",
+  "panel": "",
+  "lines": [],
+  "prompt": "",
+  "desc": ""
+ }
+]
