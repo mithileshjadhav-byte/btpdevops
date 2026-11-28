@@ -207,7 +207,8 @@ def main():
         vf += ",format=yuv420p"
 
         # 4. Audio: mix the voice clips at their start times, padded with silence.
-        cmd = ["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-i", str(img)]
+        cmd = ["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS),
+               "-t", f"{dur:.3f}", "-i", str(img)]  # -t stops the looped image (otherwise it can hang)
         voiced = [(a, s) for (a, _, _, _), s in zip(clips, starts) if a]
         for a, _ in voiced:
             cmd += ["-i", str(a)]
