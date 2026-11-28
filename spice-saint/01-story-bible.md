@@ -206,7 +206,27 @@ In Indian tradition, *annadaan* (giving food) is called the greatest gift.
 
 ## 8. Series Structure
 
-### Season 1 — "The Empty One / खाली" (12 episodes)
+### Episode format (every season ≈ 2 hours)
+**12 episodes × about 10 minutes = about 120 minutes per season.**
+
+| Time | Segment | Notes |
+|---|---|---|
+| 0:00–0:20 | **Cold open** | Tadka sizzle plus a hook moment from this episode |
+| 0:20–0:50 | **Opening title** | 30s, made **once** and reused every episode |
+| 0:50–5:00 | **Part A** | Story, which ends on a mini-cliffhanger |
+| ~5:00 | *Mid-roll ad break* | Allowed on YouTube because the video is 8+ minutes |
+| 5:00–9:00 | **Part B** | Story and the episode's big moment (a fight, power-up or dish) |
+| 9:00–9:40 | **Recipe card** | The real dish plus a "traditionally used for" spice fact |
+| 9:40–10:00 | **Next episode preview** | Plus the YouTube end screen |
+
+- About **8 minutes of new story per episode**, roughly 130–150 shots.
+- **Reusable shots** made once and used all season: the opening title, the chakra
+  lotus power-up, the tadka sizzle, the dabba-opening shot, and the fort and
+  village establishing shots.
+- **Shorts:** cut 2–3 vertical clips of 30–60s from every episode (best fight,
+  funniest moment, recipe card). That's about 30 Shorts per season to bring in viewers.
+
+### Season 1 — "The Empty One / खाली" (12 episodes × ~10 min ≈ 2 hours)
 | # | Title (EN / HI) | Spice / power moment | Story |
 |---|---|---|---|
 | 1 | Last Order / आख़िरी ऑर्डर | Vada pav (Earth) | Rohan's failing stall, the white-saree customer, his death saving a boy. He wakes up as Anand, "Khaali," at Fort Kesari. |

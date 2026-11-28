@@ -38,3 +38,34 @@ Intel Mac: use hosted services for images too (Midjourney, or Flux through fal.a
 3. Train or prepare the Asha reference images and generate Shots 8, 10 and 13.
 4. Animate all 14 shots, add voices, and edit the 60-second pilot.
 5. Post the pilot as a Short in both languages and watch the comments.
+
+## Scale of a 2-hour season (be realistic)
+| Item | Per episode (~10 min) | Per season (12 eps, ~2 hr) |
+|---|---|---|
+| New shots | ~130–150 | ~1,600–1,800 |
+| AI video clips (about half the shots; the rest are stills with camera moves, parallax and effects) | ~70 | ~800 |
+| Generated video including retries (×2–3) | ~15–20 min | ~3 hours |
+| Voice audio (EN + HI) | ~20 min | ~4 hours |
+
+**Rough cost per season** (prices vary widely and change often, so check before you commit):
+- Video generation: **about $500–3,000**, the biggest cost. Plans with
+  unlimited or relaxed generation can bring this down a lot.
+- Voices: a higher ElevenLabs tier, about $22–99/month while producing.
+- Images: about free, generated locally on your M4.
+- Music: about $10–30/month.
+
+**Time:** for one person, plan on **2–3 weeks per episode** at first, getting
+faster once the character LoRAs, the reusable shots and the workflow are set up.
+
+## How to keep it doable
+1. **Release weekly as you go.** Don't wait for the full season, and use viewer
+   feedback from the early episodes.
+2. **Use limited animation.** Anime itself uses many still frames with camera
+   pans, effects and lip flaps. Only animate the moments that matter: fights,
+   cooking and power-ups.
+3. **Build a shot bank of reusable shots** (opening, power-up lotus, tadka
+   sizzle, locations).
+4. **Let automation do the repetitive work.** Claude can turn each script into
+   batch prompt files, generate all the voice lines through the API, and build
+   the rough cut automatically with ffmpeg. You spend your time choosing the best
+   takes and doing the final edit.

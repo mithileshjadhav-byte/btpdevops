@@ -14,5 +14,6 @@ the strongest being in that world by feeding people.
 | [archive/](archive/) | Version 1 scripts (Asha / Velmora), replaced |
 
 ## Format
-- Season 1: 12 episodes, 3–5 minutes each, plus Shorts cuts.
+- Each season: 12 episodes × about 10 minutes, so **about 2 hours per season**.
+- 2–3 Shorts cut from every episode.
 - English and Hindi versions of every episode.
