@@ -1,6 +1,6 @@
 # Episode 1 — "Last Order / आख़िरी ऑर्डर"
 
-**Runtime:** about 10:00 · **Shots:** about 115 + the reusable opening · **Format:** 16:9
+**Runtime:** about 10:00 · **Shots:** 90 (including recipe card and preview) + the 8-shot reusable opening · **Format:** 16:9
 **Purpose of this episode:** make viewers care about Rohan and Aaji, kill him
 heroically, and reveal **only** that he's in a new world with a secret System.
 No powers yet, no world explanations (those come in Episode 2). Two quiet
