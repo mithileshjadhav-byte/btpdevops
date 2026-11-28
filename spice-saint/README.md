@@ -12,6 +12,7 @@ seasoned. Her cooking turns out to be magic, and that makes her dangerous.
 | [01-story-bible.md](01-story-bible.md) | World, magic system, characters with design prompts, art style, 10-episode season arc |
 | [02-pilot-script.md](02-pilot-script.md) | 60-second pilot: EN + HI dialogue, shot list, image/video prompts |
 | [03-production-mac.md](03-production-mac.md) | Tool setup on a Mac, the step-by-step pipeline, costs |
+| [04-episode-01-script.md](04-episode-01-script.md) | Full Episode 1 script (~3 min, 40 shots + recipe card), EN + HI, all prompts |
 
 ## Format
 - Season 1: 10 episodes, 2–3 minutes each, plus a 60-second Short cut of each.
