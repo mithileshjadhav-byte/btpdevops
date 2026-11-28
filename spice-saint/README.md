@@ -2,14 +2,15 @@
 
 Original isekai battle anime made with AI, in English and Hindi, based on Indian mythology.
 
-**Logline:** A failed Mumbai street-food cook is reborn in a world of spirit
-warriors and demons, where nobody knows that spices hold power, and he becomes
-the strongest being in that world by feeding people.
+**Logline:** In a world of spirit warriors and demons, spices are outlawed as
+deadly poison from the gods' war. A Mumbai street-food cook is reborn there, the
+one person whose body can eat that "poison," and he rises from the weakest boy in
+the world to its strongest warrior.
 
 ## Files
 | File | Contents |
 |---|---|
-| [01-story-bible.md](01-story-bible.md) | World, three-layer power system (spices, annadaan, prasad), seven-chakra ranking, cast with design prompts, art style, Season 1 episode list, Seasons 2–5 arc |
+| [01-story-bible.md](01-story-bible.md) | World intro, cosmology and map, native power system (Diksha, five elements, chakras), the spice taboo, Anand's three paths (Vish, Rasa, Prasad), cast with design prompts, art style, Season 1 episode list, Seasons 2–5 arc |
 | [03-production-mac.md](03-production-mac.md) | Tool setup on a Mac (M4), the step-by-step pipeline, costs |
 | [archive/](archive/) | Version 1 scripts (Asha / Velmora), replaced |
 
