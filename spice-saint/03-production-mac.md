@@ -33,11 +33,14 @@ Intel Mac: use hosted services for images too (Midjourney, or Flux through fal.a
 - **Total: roughly $35–80/month** for the pilot plus the first few episodes.
 
 ## Order of work (next 2 weeks)
-1. Install Draw Things or ComfyUI and test the style with Shots 1, 2 and 14 (no characters needed).
-2. Generate the Asha model sheet with the design prompt and choose a final look.
-3. Train or prepare the Asha reference images and generate Shots 8, 10 and 13.
-4. Animate all 14 shots, add voices, and edit the 60-second pilot.
-5. Post the pilot as a Short in both languages and watch the comments.
+1. Install Draw Things or ComfyUI and test the art style with shots that have no
+   characters: food glowing with spice magic, Pranavarsha temple landscapes, the tadka sizzle.
+2. Generate model sheets for Anand, Devika, Bhola and Mirchi from the design
+   prompts in the story bible, and choose their final looks.
+3. Train a LoRA for each main character, starting with Anand.
+4. Make the reusable shot bank: the opening title, the chakra lotus power-up, the
+   tadka sizzle, the Akshaya Dabba opening.
+5. Produce Episode 1 once its full script is written.
 
 ## Scale of a 2-hour season (be realistic)
 | Item | Per episode (~10 min) | Per season (12 eps, ~2 hr) |
