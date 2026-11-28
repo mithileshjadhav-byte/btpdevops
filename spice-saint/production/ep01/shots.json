@@ -14,9 +14,9 @@
     "hi": "कहते हैं, मौत एक बार आती है।"
    }
   ],
-  "desc": "extreme close-up of roaring orange funeral pyre flames, wood logs, sparks rising into a colourful dawn sky",
-  "prompt": "extreme close-up of roaring orange funeral pyre flames, wood logs, sparks rising into a colourful dawn sky, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "desc": "extreme close-up, low angle: a Hindu funeral pyre of stacked logs with orange marigold garlands, roaring flames fill the frame, sparks and embers flying, blurred pink dawn sky behind",
+  "prompt": "extreme close-up, low angle: a Hindu funeral pyre of stacked logs with orange marigold garlands, roaring flames fill the frame, sparks and embers flying, blurred pink dawn sky behind, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "C2",
@@ -27,8 +27,8 @@
   "panel": "",
   "lines": [],
   "desc": "extreme close-up of a boy's eyes snapping open amid flames, reflecting fire, shock",
-  "prompt": "extreme close-up of a boy's eyes snapping open amid flames, reflecting fire, shock, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "extreme close-up of a boy's eyes snapping open amid flames, reflecting fire, shock, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "C3",
@@ -39,8 +39,8 @@
   "panel": "",
   "lines": [],
   "desc": "golden glowing light flaring from a steel spice box clutched in a boy's hand among the flames",
-  "prompt": "golden glowing light flaring from a steel spice box clutched in a boy's hand among the flames, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "golden glowing light flaring from a steel spice box clutched in a boy's hand among the flames, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "C4",
@@ -69,8 +69,8 @@
   "panel": "",
   "lines": [],
   "desc": "single red chilli falling into glowing oil, explosion of golden spice light",
-  "prompt": "single red chilli falling into glowing oil, explosion of golden spice light, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "single red chilli falling into glowing oil, explosion of golden spice light, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP1",
@@ -81,8 +81,8 @@
   "panel": "",
   "lines": [],
   "desc": "Mustard seeds bursting in slow motion, forming the shape of a lotus",
-  "prompt": "Mustard seeds bursting in slow motion, forming the shape of a lotus, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Mustard seeds bursting in slow motion, forming the shape of a lotus, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP2",
@@ -93,8 +93,8 @@
   "panel": "",
   "lines": [],
   "desc": "Anand running across a flowering valley, spice colours trailing behind him",
-  "prompt": "Anand running across a flowering valley, spice colours trailing behind him, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Anand running across a flowering valley, spice colours trailing behind him, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP3",
@@ -105,8 +105,8 @@
   "panel": "",
   "lines": [],
   "desc": "Devika's spear slashing through wind, Bhola smashing the ground",
-  "prompt": "Devika's spear slashing through wind, Bhola smashing the ground, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Devika's spear slashing through wind, Bhola smashing the ground, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP4",
@@ -117,8 +117,8 @@
   "panel": "",
   "lines": [],
   "desc": "Mirchi the Yali cub leaping through red chilli trees",
-  "prompt": "Mirchi the Yali cub leaping through red chilli trees, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Mirchi the Yali cub leaping through red chilli trees, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP5",
@@ -129,8 +129,8 @@
   "panel": "",
   "lines": [],
   "desc": "The spice box opening, nine glowing slots spinning",
-  "prompt": "The spice box opening, nine glowing slots spinning, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "The spice box opening, nine glowing slots spinning, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP6",
@@ -141,8 +141,8 @@
   "panel": "",
   "lines": [],
   "desc": "The silhouettes of the devas in the clouds, the Bhog Altar glowing",
-  "prompt": "The silhouettes of the devas in the clouds, the Bhog Altar glowing, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "The silhouettes of the devas in the clouds, the Bhog Altar glowing, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP7",
@@ -153,8 +153,8 @@
   "panel": "",
   "lines": [],
   "desc": "The Patala Rift and the shadow of a colossal mouth",
-  "prompt": "The Patala Rift and the shadow of a colossal mouth, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "The Patala Rift and the shadow of a colossal mouth, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "OP8",
@@ -165,8 +165,8 @@
   "panel": "",
   "lines": [],
   "desc": "Anand with the flaming ladle-mace and the Neel-Rekha glowing; title logo",
-  "prompt": "Anand with the flaming ladle-mace and the Neel-Rekha glowing; title logo, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Anand with the flaming ladle-mace and the Neel-Rekha glowing; title logo, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A1",
@@ -177,8 +177,8 @@
   "panel": "",
   "lines": [],
   "desc": "small vada pav street stall on a busy Dadar corner at dusk, blue tarp roof, hanging lantern, faded hand-painted sign, light rain, people rushing past without stopping",
-  "prompt": "small vada pav street stall on a busy Dadar corner at dusk, blue tarp roof, hanging lantern, faded hand-painted sign, light rain, people rushing past without stopping, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "small vada pav street stall on a busy Dadar corner at dusk, blue tarp roof, hanging lantern, faded hand-painted sign, light rain, people rushing past without stopping, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A2",
@@ -189,8 +189,8 @@
   "panel": "",
   "lines": [],
   "desc": "black smoking vada pav fritters in a wok of dark oil, burnt, smoke rising",
-  "prompt": "black smoking vada pav fritters in a wok of dark oil, burnt, smoke rising, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "black smoking vada pav fritters in a wok of dark oil, burnt, smoke rising, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A3",
@@ -208,8 +208,8 @@
    }
   ],
   "desc": "[ROHAN] waving smoke away from a wok with a newspaper, coughing, annoyed",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers waving smoke away from a wok with a newspaper, coughing, annoyed, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers waving smoke away from a wok with a newspaper, coughing, annoyed, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A4",
@@ -227,8 +227,8 @@
    }
   ],
   "desc": "[PANDU] leaning on the stall counter laughing, holding a burnt vada pav, [ROHAN] glaring",
-  "prompt": "cheerful Indian taxi driver, 40s, thick mustache, khaki uniform, round belly leaning on the stall counter laughing, holding a burnt vada pav, Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers glaring, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "cheerful Indian taxi driver, 40s, thick mustache, khaki uniform, round belly leaning on the stall counter laughing, holding a burnt vada pav, Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers glaring, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A5",
@@ -246,8 +246,8 @@
    }
   ],
   "desc": "[ROHAN] forcing a sarcastic smile",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers forcing a sarcastic smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers forcing a sarcastic smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A7",
@@ -265,8 +265,8 @@
    }
   ],
   "desc": "[SHETTY] under a black umbrella at the stall, tapping a gold watch, smug, rain, neon light",
-  "prompt": "plump Indian landlord, 50s, gold chain, white shirt, oiled hair, umbrella, smug expression under a black umbrella at the stall, tapping a gold watch, smug, rain, neon light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "plump Indian landlord, 50s, gold chain, white shirt, oiled hair, umbrella, smug expression under a black umbrella at the stall, tapping a gold watch, smug, rain, neon light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A8",
@@ -277,8 +277,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ROHAN] gripping the counter, jaw tight, rain dripping from the tarp",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers gripping the counter, jaw tight, rain dripping from the tarp, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers gripping the counter, jaw tight, rain dripping from the tarp, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A10",
@@ -296,8 +296,8 @@
    }
   ],
   "desc": "close-up of an old faded photo taped to a pole: a smiling old Indian woman in a green saree at the same street stall, rain drops on the photo",
-  "prompt": "close-up of an old faded photo taped to a pole: a smiling old Indian woman in a green saree at the same street stall, rain drops on the photo, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "close-up of an old faded photo taped to a pole: a smiling old Indian woman in a green saree at the same street stall, rain drops on the photo, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A11",
@@ -308,8 +308,8 @@
   "panel": "",
   "lines": [],
   "desc": "old round steel spice box (masala dabba) closed on a shelf, dusty, a single drop of rain on its lid",
-  "prompt": "old round steel spice box (masala dabba) closed on a shelf, dusty, a single drop of rain on its lid, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "old round steel spice box (masala dabba) closed on a shelf, dusty, a single drop of rain on its lid, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, evening, light rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A12",
@@ -320,8 +320,8 @@
   "panel": "",
   "lines": [],
   "desc": "same street stall in bright afternoon sun years ago, freshly painted, crowd of happy customers, [AAJI] frying vadas confidently",
-  "prompt": "same street stall in bright afternoon sun years ago, freshly painted, crowd of happy customers, 70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines frying vadas confidently, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "same street stall in bright afternoon sun years ago, freshly painted, crowd of happy customers, 70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines frying vadas confidently, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A13",
@@ -339,8 +339,8 @@
    }
   ],
   "desc": "old wrinkled hands with steel bangles dropping black mustard seeds into hot oil, seeds bursting and dancing, curry leaves, golden light",
-  "prompt": "old wrinkled hands with steel bangles dropping black mustard seeds into hot oil, seeds bursting and dancing, curry leaves, golden light, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "old wrinkled hands with steel bangles dropping black mustard seeds into hot oil, seeds bursting and dancing, curry leaves, golden light, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A14",
@@ -358,8 +358,8 @@
    }
   ],
   "desc": "[TEEN ROHAN] sitting on a stool behind the stall, scrolling his phone, not looking up",
-  "prompt": "Indian teenage boy, 16, messy black hair, warm brown skin, earphones, looking at smartphone, bored expression, t-shirt and shorts sitting on a stool behind the stall, scrolling his phone, not looking up, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian teenage boy, 16, messy black hair, warm brown skin, earphones, looking at smartphone, bored expression, t-shirt and shorts sitting on a stool behind the stall, scrolling his phone, not looking up, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A15",
@@ -377,8 +377,8 @@
    }
   ],
   "desc": "[AAJI] laughing and flicking water from her fingers at [TEEN ROHAN], who flinches",
-  "prompt": "70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines laughing and flicking water from her fingers at Indian teenage boy, 16, messy black hair, warm brown skin, earphones, looking at smartphone, bored expression, t-shirt and shorts, who flinches, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines laughing and flicking water from her fingers at Indian teenage boy, 16, messy black hair, warm brown skin, earphones, looking at smartphone, bored expression, t-shirt and shorts, who flinches, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A16",
@@ -396,8 +396,8 @@
    }
   ],
   "desc": "[AAJI] holding up a single red chilli between two fingers, eyes serious behind her glasses, golden backlight",
-  "prompt": "70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines holding up a single red chilli between two fingers, eyes serious behind her glasses, golden backlight, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines holding up a single red chilli between two fingers, eyes serious behind her glasses, golden backlight, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A18",
@@ -408,8 +408,8 @@
   "panel": "",
   "lines": [],
   "desc": "dim hospital ward at night, [AAJI] small and frail in a hospital bed, a drip, [ROHAN] (age 23) sitting beside her, the steel spice box on the blanket",
-  "prompt": "dim hospital ward at night, 70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines small and frail in a hospital bed, a drip, Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers (age 23) sitting beside her, the steel spice box on the blanket, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, colder light, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "dim hospital ward at night, 70 year old Indian woman, warm brown skin, grey hair in a tight bun, small gold nose stud, round steel-rimmed glasses, faded green cotton saree, steel bangles, sharp kind eyes, laugh lines small and frail in a hospital bed, a drip, Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers (age 23) sitting beside her, the steel spice box on the blanket, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, colder light, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A19",
@@ -427,8 +427,8 @@
    }
   ],
   "desc": "frail old hands pressing a round steel spice box into a young man's hands",
-  "prompt": "frail old hands pressing a round steel spice box into a young man's hands, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "frail old hands pressing a round steel spice box into a young man's hands, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A20",
@@ -446,8 +446,8 @@
    }
   ],
   "desc": "[ROHAN] crying, holding her hand",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers crying, holding her hand, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers crying, holding her hand, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A21",
@@ -465,8 +465,8 @@
    }
   ],
   "desc": "heart monitor screen showing a flat line, soft focus",
-  "prompt": "heart monitor screen showing a flat line, soft focus, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "heart monitor screen showing a flat line, soft focus, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A23",
@@ -477,8 +477,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ROHAN] taping a handwritten cardboard sign onto the stall, rain getting heavier, dejected",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers taping a handwritten cardboard sign onto the stall, rain getting heavier, dejected, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers taping a handwritten cardboard sign onto the stall, rain getting heavier, dejected, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A24",
@@ -496,8 +496,8 @@
    }
   ],
   "desc": "[CHINTU] running up to the stall in the rain holding newspapers over his head, smiling hopefully",
-  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes running up to the stall in the rain holding newspapers over his head, smiling hopefully, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes running up to the stall in the rain holding newspapers over his head, smiling hopefully, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A25",
@@ -515,8 +515,8 @@
    }
   ],
   "desc": "[ROHAN] sighing, a small reluctant smile",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers sighing, a small reluctant smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers sighing, a small reluctant smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A26",
@@ -534,8 +534,8 @@
    }
   ],
   "desc": "[CHINTU] grinning, hugging two wrapped vada pavs, running off into the rain",
-  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes grinning, hugging two wrapped vada pavs, running off into the rain, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes grinning, hugging two wrapped vada pavs, running off into the rain, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A27",
@@ -553,8 +553,8 @@
    }
   ],
   "desc": "[ROHAN] sitting on a plastic stool, holding the last fresh golden vada pav, steam rising, his stomach visibly growling, comedic",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers sitting on a plastic stool, holding the last fresh golden vada pav, steam rising, his stomach visibly growling, comedic, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers sitting on a plastic stool, holding the last fresh golden vada pav, steam rising, his stomach visibly growling, comedic, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A28",
@@ -572,8 +572,8 @@
    }
   ],
   "desc": "[WHITE SAREE WOMAN] standing silently at the stall counter in the rain, face hidden, no umbrella but somehow dry",
-  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious standing silently at the stall counter in the rain, face hidden, no umbrella but somehow dry, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious standing silently at the stall counter in the rain, face hidden, no umbrella but somehow dry, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A29",
@@ -584,8 +584,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ROHAN] looking at the vada pav in his hand, then at the old woman, hesitating",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers looking at the vada pav in his hand, then at the old woman, hesitating, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers looking at the vada pav in his hand, then at the old woman, hesitating, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A31",
@@ -603,8 +603,8 @@
    }
   ],
   "desc": "[ROHAN] standing and holding out the vada pav with both hands to the old woman, gentle smile",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers standing and holding out the vada pav with both hands to the old woman, gentle smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers standing and holding out the vada pav with both hands to the old woman, gentle smile, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A32",
@@ -615,8 +615,8 @@
   "panel": "",
   "lines": [],
   "desc": "thin wrinkled hands breaking a vada pav, steam rising in golden light, warm glow despite the rain",
-  "prompt": "thin wrinkled hands breaking a vada pav, steam rising in golden light, warm glow despite the rain, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "thin wrinkled hands breaking a vada pav, steam rising in golden light, warm glow despite the rain, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A33",
@@ -634,8 +634,8 @@
    }
   ],
   "desc": "[WHITE SAREE WOMAN] eating, face still hidden, only a peaceful smile visible",
-  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious eating, face still hidden, only a peaceful smile visible, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious eating, face still hidden, only a peaceful smile visible, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A34",
@@ -653,8 +653,8 @@
    }
   ],
   "desc": "[ROHAN] surprised",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers surprised, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers surprised, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A35",
@@ -672,8 +672,8 @@
    }
   ],
   "desc": "[WHITE SAREE WOMAN] leaning slightly forward, only her smiling lips visible under the shadow of the saree",
-  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious leaning slightly forward, only her smiling lips visible under the shadow of the saree, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "very old Indian woman in a plain white saree, face always hidden in shadow under the edge of her saree, thin wrinkled hands, calm, mysterious leaning slightly forward, only her smiling lips visible under the shadow of the saree, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A37",
@@ -684,8 +684,8 @@
   "panel": "",
   "lines": [],
   "desc": "a single grain of rice on a wet wooden counter glowing with soft golden light",
-  "prompt": "a single grain of rice on a wet wooden counter glowing with soft golden light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a single grain of rice on a wet wooden counter glowing with soft golden light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A38",
@@ -703,8 +703,8 @@
    }
   ],
   "desc": "[ROHAN] looking up; the counter in front of him is empty, nobody there, rain pouring",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers looking up; the counter in front of him is empty, nobody there, rain pouring, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers looking up; the counter in front of him is empty, nobody there, rain pouring, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A39",
@@ -715,8 +715,8 @@
   "panel": "",
   "lines": [],
   "desc": "Mumbai street at night suddenly plunged into darkness, every neon sign and street lamp going out in a wave, heavy rain, only lightning lighting the scene",
-  "prompt": "Mumbai street at night suddenly plunged into darkness, every neon sign and street lamp going out in a wave, heavy rain, only lightning lighting the scene, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Mumbai street at night suddenly plunged into darkness, every neon sign and street lamp going out in a wave, heavy rain, only lightning lighting the scene, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "A40",
@@ -734,8 +734,8 @@
    }
   ],
   "desc": "flooded Mumbai street in torrential rain at night, water rising to knee height, people wading, a distant flood siren, lightning",
-  "prompt": "flooded Mumbai street in torrential rain at night, water rising to knee height, people wading, a distant flood siren, lightning, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "flooded Mumbai street in torrential rain at night, water rising to knee height, people wading, a distant flood siren, lightning, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, heavier rain, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B1",
@@ -746,8 +746,8 @@
   "panel": "",
   "lines": [],
   "desc": "flooded street intersection at night, knee-deep water, [CHINTU] stranded on a road divider clutching his newspapers, crying",
-  "prompt": "flooded street intersection at night, knee-deep water, skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes stranded on a road divider clutching his newspapers, crying, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "flooded street intersection at night, knee-deep water, skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes stranded on a road divider clutching his newspapers, crying, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B3",
@@ -758,8 +758,8 @@
   "panel": "",
   "lines": [],
   "desc": "a broken electric pole leaning, a snapped power cable sparking violently above flood water, lightning",
-  "prompt": "a broken electric pole leaning, a snapped power cable sparking violently above flood water, lightning, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a broken electric pole leaning, a snapped power cable sparking violently above flood water, lightning, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B4",
@@ -770,8 +770,8 @@
   "panel": "",
   "lines": [],
   "desc": "sparking power cable falling towards dark flood water, slow motion",
-  "prompt": "sparking power cable falling towards dark flood water, slow motion, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "sparking power cable falling towards dark flood water, slow motion, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B5",
@@ -789,8 +789,8 @@
    }
   ],
   "desc": "[ROHAN] eyes wide, shouting",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers eyes wide, shouting, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers eyes wide, shouting, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B6",
@@ -801,8 +801,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ROHAN] lunging through the water and shoving [CHINTU] up onto a high wooden handcart, motion blur, splash",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers lunging through the water and shoving skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes up onto a high wooden handcart, motion blur, splash, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers lunging through the water and shoving skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes up onto a high wooden handcart, motion blur, splash, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B7",
@@ -813,8 +813,8 @@
   "panel": "",
   "lines": [],
   "desc": "the sparking cable hitting the flood water right where [ROHAN] stands, blinding blue-white electric flash",
-  "prompt": "the sparking cable hitting the flood water right where Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers stands, blinding blue-white electric flash, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "the sparking cable hitting the flood water right where Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers stands, blinding blue-white electric flash, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B8",
@@ -832,8 +832,8 @@
    }
   ],
   "desc": "[CHINTU] safe on the handcart, screaming, reaching out, lit by blue electric light",
-  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes safe on the handcart, screaming, reaching out, lit by blue electric light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "skinny Indian boy, 9 years old, wet messy hair, torn school uniform, carrying a bundle of newspapers, big hopeful eyes safe on the handcart, screaming, reaching out, lit by blue electric light, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B9",
@@ -844,8 +844,8 @@
   "panel": "",
   "lines": [],
   "desc": "a hand clutching a round steel spice box sinking into dark water, tiny bubbles, faint golden light glowing from the box",
-  "prompt": "a hand clutching a round steel spice box sinking into dark water, tiny bubbles, faint golden light glowing from the box, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a hand clutching a round steel spice box sinking into dark water, tiny bubbles, faint golden light glowing from the box, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B10",
@@ -856,8 +856,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ROHAN] underwater, eyes half-closed, peaceful, hair floating, a faint golden glow on his face",
-  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers underwater, eyes half-closed, peaceful, hair floating, a faint golden glow on his face, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian man, 24 years old, lean, warm brown skin, messy black hair, light stubble, tired eyes, orange cloth headband, faded grey t-shirt, cooking apron, burn marks on fingers underwater, eyes half-closed, peaceful, hair floating, a faint golden glow on his face, Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody, storm, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B12",
@@ -868,8 +868,8 @@
   "panel": "",
   "lines": [],
   "desc": "a young man in a grey t-shirt falling slowly through a cosmic void of swirling coloured spice galaxies, red chilli stars, golden turmeric nebulae, black mustard-seed constellations",
-  "prompt": "a young man in a grey t-shirt falling slowly through a cosmic void of swirling coloured spice galaxies, red chilli stars, golden turmeric nebulae, black mustard-seed constellations, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a young man in a grey t-shirt falling slowly through a cosmic void of swirling coloured spice galaxies, red chilli stars, golden turmeric nebulae, black mustard-seed constellations, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B13",
@@ -880,8 +880,8 @@
   "panel": "",
   "lines": [],
   "desc": "the steel spice box floating beside the falling young man, opening slightly, golden light pouring out, nine glowing points of coloured light circling it",
-  "prompt": "the steel spice box floating beside the falling young man, opening slightly, golden light pouring out, nine glowing points of coloured light circling it, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "the steel spice box floating beside the falling young man, opening slightly, golden light pouring out, nine glowing points of coloured light circling it, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B14",
@@ -899,8 +899,8 @@
    }
   ],
   "desc": "far away in the cosmic void, a giant silhouette of an old woman in a white saree, faceless, made of soft golden light, holding a single glowing grain of rice in her palm",
-  "prompt": "far away in the cosmic void, a giant silhouette of an old woman in a white saree, faceless, made of soft golden light, holding a single glowing grain of rice in her palm, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "far away in the cosmic void, a giant silhouette of an old woman in a white saree, faceless, made of soft golden light, holding a single glowing grain of rice in her palm, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B15",
@@ -911,8 +911,8 @@
   "panel": "",
   "lines": [],
   "desc": "a single glowing grain of rice falling into the steel spice box, blinding golden flash",
-  "prompt": "a single glowing grain of rice falling into the steel spice box, blinding golden flash, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a single glowing grain of rice falling into the steel spice box, blinding golden flash, cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B16",
@@ -922,9 +922,9 @@
   "motion": "",
   "panel": "",
   "lines": [],
-  "desc": "cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, painted temple towers, floating temple islands in a pink and gold sky, a distant stone fortress",
-  "prompt": "cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, painted temple towers, floating temple islands in a pink and gold sky, a distant stone fortress, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "desc": "cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, tall carved Hindu temple gopuram towers, floating rock islands with small Hindu temples in a pink and gold sky, a distant stone fortress",
+  "prompt": "cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, tall carved Hindu temple gopuram towers, floating rock islands with small Hindu temples in a pink and gold sky, a distant stone fortress, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B17",
@@ -935,8 +935,8 @@
   "panel": "",
   "lines": [],
   "desc": "a wooden funeral pyre with a boy's body wrapped in white cloth, marigold garlands, a few mourners in simple colourful clothes, a priest raising a burning torch",
-  "prompt": "a wooden funeral pyre with a boy's body wrapped in white cloth, marigold garlands, a few mourners in simple colourful clothes, a priest raising a burning torch, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a wooden funeral pyre with a boy's body wrapped in white cloth, marigold garlands, a few mourners in simple colourful clothes, a priest raising a burning torch, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B18",
@@ -954,8 +954,8 @@
    }
   ],
   "desc": "[BHOLA] kneeling by the pyre, sobbing loudly, huge shoulders shaking, holding a bowl of food",
-  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful kneeling by the pyre, sobbing loudly, huge shoulders shaking, holding a bowl of food, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful kneeling by the pyre, sobbing loudly, huge shoulders shaking, holding a bowl of food, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B19",
@@ -973,8 +973,8 @@
    }
   ],
   "desc": "[DEVIKA] on a white horse on a ridge above the ghat, crimson armor, glancing down coldly, other armored riders behind her",
-  "prompt": "anime girl, 17 years old, warrior, fair-brown skin, long black hair in a high braid with gold rings, sharp eyes, crimson and gold armor with lotus motifs, long spear crackling with wind, serious proud expression on a white horse on a ridge above the ghat, crimson armor, glancing down coldly, other armored riders behind her, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian girl, 17 years old, warrior, fair-brown skin, long black hair in a high braid with gold rings, sharp eyes, crimson and gold armor with lotus motifs, long spear crackling with wind, serious proud expression on a white horse on a ridge above the ghat, crimson armor, glancing down coldly, other armored riders behind her, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B20",
@@ -985,8 +985,8 @@
   "panel": "",
   "lines": [],
   "desc": "burning torch touching the base of the pyre, flames catching",
-  "prompt": "burning torch touching the base of the pyre, flames catching, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "burning torch touching the base of the pyre, flames catching, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B21",
@@ -997,8 +997,8 @@
   "panel": "",
   "lines": [],
   "desc": "flames rising up the funeral pyre, marigolds catching fire",
-  "prompt": "flames rising up the funeral pyre, marigolds catching fire, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "flames rising up the funeral pyre, marigolds catching fire, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B22",
@@ -1009,8 +1009,8 @@
   "panel": "",
   "lines": [],
   "desc": "a boy's eyes snapping open amid flames",
-  "prompt": "a boy's eyes snapping open amid flames, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a boy's eyes snapping open amid flames, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B23",
@@ -1028,8 +1028,8 @@
    }
   ],
   "desc": "[ANAND] sitting bolt upright on the burning pyre, white cloth falling away, panicking, flames all around, comedic horror",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin sitting bolt upright on the burning pyre, white cloth falling away, panicking, flames all around, comedic horror, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin sitting bolt upright on the burning pyre, white cloth falling away, panicking, flames all around, comedic horror, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B24",
@@ -1040,8 +1040,8 @@
   "panel": "",
   "lines": [],
   "desc": "a round steel spice box in his hand, glowing golden",
-  "prompt": "a round steel spice box in his hand, glowing golden, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a round steel spice box in his hand, glowing golden, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B25",
@@ -1060,8 +1060,8 @@
   ],
   "is_panel": true,
   "desc": "[ANAND] frozen in shock on the pyre, golden light reflected on his face, flames around him",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin frozen in shock on the pyre, golden light reflected on his face, flames around him, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, PANEL, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin frozen in shock on the pyre, golden light reflected on his face, flames around him, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, PANEL, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B26",
@@ -1097,8 +1097,8 @@
   "panel": "3… 2… → ✓",
   "lines": [],
   "desc": "[ANAND] rolling off the burning pyre and tumbling down onto wet riverbank mud, sparks flying, comedic",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin rolling off the burning pyre and tumbling down onto wet riverbank mud, sparks flying, comedic, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin rolling off the burning pyre and tumbling down onto wet riverbank mud, sparks flying, comedic, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B28",
@@ -1116,8 +1116,8 @@
    }
   ],
   "desc": "mourners screaming and running away in terror, the priest dropping his torch, a boy covered in mud and ash rising beside the burning pyre",
-  "prompt": "mourners screaming and running away in terror, the priest dropping his torch, a boy covered in mud and ash rising beside the burning pyre, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "mourners screaming and running away in terror, the priest dropping his torch, a boy covered in mud and ash rising beside the burning pyre, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B29",
@@ -1128,8 +1128,8 @@
   "panel": "",
   "lines": [],
   "desc": "[BHOLA] staring with his mouth open, bowl of food falling from his hands",
-  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful staring with his mouth open, bowl of food falling from his hands, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful staring with his mouth open, bowl of food falling from his hands, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B30",
@@ -1153,8 +1153,8 @@
    }
   ],
   "desc": "[BHOLA] crushing [ANAND] in a giant bear hug, crying happy tears, [ANAND]'s legs dangling, comedic",
-  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful crushing anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin in a giant bear hug, crying happy tears, anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's legs dangling, comedic, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, dawn, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful crushing Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin in a giant bear hug, crying happy tears, Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's legs dangling, comedic, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, dawn, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B31",
@@ -1172,8 +1172,8 @@
    }
   ],
   "desc": "[BHOLA] holding [ANAND] by the shoulders, worried",
-  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful holding anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin by the shoulders, worried, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful holding Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin by the shoulders, worried, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B32",
@@ -1190,9 +1190,9 @@
     "hi": "ये… मुंबई नहीं है।"
    }
   ],
-  "desc": "a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating temple islands with waterfalls, giant glowing lotus flowers on the river, painted temple towers, two pale moons in the pink-gold dawn",
-  "prompt": "a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating temple islands with waterfalls, giant glowing lotus flowers on the river, painted temple towers, two pale moons in the pink-gold dawn, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "desc": "a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating rock islands with small Hindu temples with waterfalls, giant glowing lotus flowers on the river, tall carved Hindu temple gopuram towers, two pale moons in the pink-gold dawn",
+  "prompt": "a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating rock islands with small Hindu temples with waterfalls, giant glowing lotus flowers on the river, tall carved Hindu temple gopuram towers, two pale moons in the pink-gold dawn, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B33",
@@ -1203,8 +1203,8 @@
   "panel": "",
   "lines": [],
   "desc": "far on the horizon, a vast glowing red crack in the earth with dark smoke rising from it, ominous against the colourful sky, a stone fortress before it",
-  "prompt": "far on the horizon, a vast glowing red crack in the earth with dark smoke rising from it, ominous against the colourful sky, a stone fortress before it, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "far on the horizon, a vast glowing red crack in the earth with dark smoke rising from it, ominous against the colourful sky, a stone fortress before it, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B34",
@@ -1215,8 +1215,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ANAND] kneeling at the river's edge, looking at his reflection in the water",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin kneeling at the river's edge, looking at his reflection in the water, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin kneeling at the river's edge, looking at his reflection in the water, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B35",
@@ -1234,8 +1234,8 @@
    }
   ],
   "desc": "reflection in rippling water of a 16-year-old boy's face, warm brown skin, messy black hair, shocked expression",
-  "prompt": "reflection in rippling water of a 16-year-old boy's face, warm brown skin, messy black hair, shocked expression, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "reflection in rippling water of a 16-year-old boy's face, warm brown skin, messy black hair, shocked expression, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B35b",
@@ -1246,8 +1246,8 @@
   "panel": "",
   "lines": [],
   "desc": "warm faded memory of two small boys, one huge and chubby, one skinny, sharing a single roti on the stone steps of a colourful fortress, laughing",
-  "prompt": "warm faded memory of two small boys, one huge and chubby, one skinny, sharing a single roti on the stone steps of a colourful fortress, laughing, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, flickering, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "warm faded memory of two small boys, one huge and chubby, one skinny, sharing a single roti on the stone steps of a colourful fortress, laughing, warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours, flickering, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B35c",
@@ -1265,8 +1265,8 @@
    }
   ],
   "desc": "[ANAND] clutching his head, confused",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin clutching his head, confused, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin clutching his head, confused, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B36",
@@ -1297,8 +1297,8 @@
   "lines": [],
   "is_panel": true,
   "desc": "[ANAND] sitting on the riverbank staring at the glowing steel spice box in his lap, golden light on his face",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin sitting on the riverbank staring at the glowing steel spice box in his lap, golden light on his face, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, PANEL, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin sitting on the riverbank staring at the glowing steel spice box in his lap, golden light on his face, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, PANEL, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B38",
@@ -1316,8 +1316,8 @@
    }
   ],
   "desc": "[ANAND]'s finger reaching towards a glowing golden lock icon floating in the air",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's finger reaching towards a glowing golden lock icon floating in the air, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's finger reaching towards a glowing golden lock icon floating in the air, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B39",
@@ -1335,8 +1335,8 @@
    }
   ],
   "desc": "[ANAND]'s eyes going wide, tears welling up",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's eyes going wide, tears welling up, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin's eyes going wide, tears welling up, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B40",
@@ -1354,8 +1354,8 @@
    }
   ],
   "desc": "[BHOLA] tilting his head, confused, looking around",
-  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful tilting his head, confused, looking around, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful tilting his head, confused, looking around, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B41",
@@ -1373,8 +1373,8 @@
    }
   ],
   "desc": "[ANAND] hugging the steel spice box to his chest, wiping tears and smiling up at [BHOLA]",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin hugging the steel spice box to his chest, wiping tears and smiling up at anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin hugging the steel spice box to his chest, wiping tears and smiling up at Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B42",
@@ -1392,8 +1392,8 @@
    }
   ],
   "desc": "[BHOLA] beaming and pulling [ANAND] up by the arm, the two walking up the riverbank towards the distant colourful fortress at sunrise",
-  "prompt": "anime young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful beaming and pulling anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin up by the arm, the two walking up the riverbank towards the distant colourful fortress at sunrise, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian young man, 19 years old, giant muscular build, dark brown skin, shaved head with small topknot, round friendly face, simple orange dhoti and wrestler's belt, huge hands, always holding food, cheerful beaming and pulling Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin up by the arm, the two walking up the riverbank towards the distant colourful fortress at sunrise, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "B43",
@@ -1404,8 +1404,8 @@
   "panel": "",
   "lines": [],
   "desc": "the steel spice box at his hip, a faint golden glow leaking from under its lid",
-  "prompt": "the steel spice box at his hip, a faint golden glow leaking from under its lid, vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "the steel spice box at his hip, a faint golden glow leaking from under its lid, vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "R1",
@@ -1424,7 +1424,7 @@
   ],
   "desc": "flat cute anime illustration of boiled potatoes, green chillies, ginger, garlic, curry leaves, mustard seeds, turmeric on a wooden table",
   "prompt": "flat cute anime illustration of boiled potatoes, green chillies, ginger, garlic, curry leaves, mustard seeds, turmeric on a wooden table",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "R2",
@@ -1443,7 +1443,7 @@
   ],
   "desc": "flat cute anime illustration of potato balls dipped in yellow gram flour batter, frying golden in a wok",
   "prompt": "flat cute anime illustration of potato balls dipped in yellow gram flour batter, frying golden in a wok",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "R3",
@@ -1462,7 +1462,7 @@
   ],
   "desc": "flat cute anime illustration of a finished vada pav with red dry garlic chutney and a fried green chilli, steam, cozy",
   "prompt": "flat cute anime illustration of a finished vada pav with red dry garlic chutney and a fried green chilli, steam, cozy",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "P1",
@@ -1473,8 +1473,8 @@
   "panel": "",
   "lines": [],
   "desc": "colourful festival crowd throwing clouds of yellow and red powder",
-  "prompt": "colourful festival crowd throwing clouds of yellow and red powder, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "colourful festival crowd throwing clouds of yellow and red powder, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "P2",
@@ -1485,8 +1485,8 @@
   "panel": "",
   "lines": [],
   "desc": "armored guard shouting and pointing, alarmed",
-  "prompt": "armored guard shouting and pointing, alarmed, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "armored guard shouting and pointing, alarmed, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "P3",
@@ -1497,8 +1497,8 @@
   "panel": "",
   "lines": [],
   "desc": "[ANAND] staring at yellow turmeric powder on his palms, shocked",
-  "prompt": "anime boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin staring at yellow turmeric powder on his palms, shocked, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "Indian boy, 16 years old, lean wiry build, warm brown skin, messy black hair, bright determined eyes, orange cloth headband, burn scar on left hand, simple white kurta with rolled sleeves, cooking apron, steel spice box on belt, confident grin staring at yellow turmeric powder on his palms, shocked, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "P4",
@@ -1516,8 +1516,8 @@
    }
   ],
   "desc": "a glowing stone pillar turning pitch black",
-  "prompt": "a glowing stone pillar turning pitch black, 2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual",
-  "negative": "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+  "prompt": "a glowing stone pillar turning pitch black, 3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed",
+  "negative": "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
  },
  {
   "id": "P5",

@@ -17,9 +17,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 BIBLE = HERE.parent / "01-story-bible.md"
 
-STYLE_BASE = ("2D anime, cel shading, clean line art, soft painterly backgrounds, "
-              "cinematic lighting, high detail, studio-quality anime key visual")
-NEGATIVE = "3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo"
+STYLE_BASE = "3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed"
+# FLUX ignores negative prompts; this is for SDXL-type models. "3d" removed now that the look is 3D.
+NEGATIVE = "photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, letters, logo, pagoda, chinese architecture"
 # Words that make sense on a model sheet but not inside a scene.
 SHEET_WORDS = ["character model sheet", "model sheet", "front view", "side view", "back view",
                "white background", "multiple poses", "2D cel-shaded anime"]
@@ -36,6 +36,10 @@ TAG_RE = re.compile(r"\*([A-Z][A-Z\-]+)(?: palette)?(?:[ ,]+([^*]+))?\*")
 def clean_sheet(prompt):
     for w in SHEET_WORDS:
         prompt = prompt.replace(w, "")
+    for a, b in [("anime boy", "Indian boy"), ("anime girl", "Indian girl"), ("anime man", "Indian man"),
+                 ("anime young man", "Indian young man"), ("anime old hermit", "Indian old hermit"),
+                 ("cute anime baby yali", "cute baby yali"), ("anime asura", "asura")]:
+        prompt = prompt.replace(a, b)
     return re.sub(r"(,\s*)+", ", ", prompt).strip(" ,")
 
 

@@ -388,8 +388,20 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 ---
 
 ## 6. Art Style Guide
+**Decision: 3D animated look** for the main story (like modern 3D animated
+series), tested in Draw Things. **2D is kept** for the mythic legends
+(miniature-painting style) and the recipe cards, which makes those moments stand out.
+
 **Base for every prompt:**
-`2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual`
+`3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed`
+
+**Indian architecture rule:** always name it ("tall carved South Indian Hindu
+temple gopuram", "shikhara spire", "stone ghat steps"). A vague "fantasy
+temple" makes the AI draw Chinese pagodas.
+
+> The character design prompts below still say "2D cel-shaded anime" and
+> "model sheet". The production builder strips those words and adds the 3D
+> style automatically.
 
 - **Pranavarsha:** `vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus lakes, glowing flowers, festival colours, floating mountain shrines`
 - **Poison Fields (Vishvan):** `wild valley overflowing with giant glowing spice plants, red chilli trees, golden turmeric fields, purple pepper vines, swirling coloured spice pollen, beautiful but dangerous`
@@ -399,7 +411,7 @@ power**. When he does, a blue line, the **Neel-Rekha**, glows on his throat.
 - **Prana-pills:** `dull grey pills, lifeless`
 - **Demons:** `dark smoky asura, glowing red eyes, cracked obsidian skin, monstrous`
 - **Mumbai:** `monsoon rain, neon signs, wet streets, warm yellow street lamps, nostalgic`
-- **Negative prompt:** `3d, realistic, photo, extra fingers, deformed hands, text, watermark, blurry`
+- **Negative prompt (SDXL only; FLUX ignores it):** `photorealistic, photo, extra fingers, deformed hands, text, watermark, blurry, pagoda, chinese architecture`
 
 ---
 

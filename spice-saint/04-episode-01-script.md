@@ -15,7 +15,9 @@ memories are leaking into Rohan (B35b).
 ## Production keys
 
 ### Style base (add to every prompt)
-`2D anime, cel shading, clean line art, soft painterly backgrounds, cinematic lighting, high detail, studio-quality anime key visual`
+`3D animated film style, stylized 3D render, volumetric lighting, cinematic, highly detailed`
+> **Look decided:** 3D for the main story (tested in Draw Things with FLUX.1 schnell).
+> 2D is kept only for the recipe cards and, from Ep 2, the mythic legends (miniature-painting style).
 
 ### Character tokens (replace `[TOKEN]` with its prompt)
 | Token | Prompt |
@@ -35,7 +37,8 @@ memories are leaking into Rohan (B35b).
 - **MUMBAI-NOW:** `Mumbai street at night, monsoon rain, neon signs, wet street reflections, warm yellow street lamps, moody`
 - **FLASHBACK:** `warm golden afternoon light, soft focus edges, nostalgic, slightly faded colours`
 - **VOID:** `cosmic void, swirling coloured spice particles like galaxies, glowing, dreamlike`
-- **PRANAVARSHA:** `vibrant colourful Indian-mythology fantasy world, painted temple towers, lotus river, glowing flowers, floating temple islands in sky`
+- **PRANAVARSHA:** `vibrant colourful Indian-mythology fantasy world, tall carved South Indian Hindu temple gopuram towers, lotus river, glowing flowers, floating rock islands with small Hindu temples`
+  > Always name the architecture ("Hindu temple gopuram", "shikhara spire", "carved stone"). Saying only "temple" or "temple islands" makes FLUX draw Chinese pagodas.
 - **SYSTEM PANEL:** added in the edit as a golden, translucent, thali-shaped panel with a lotus border. **No AI-generated text.**
 
 ### Voices
@@ -61,7 +64,8 @@ memories are leaking into Rohan (B35b).
 ## COLD OPEN (0:00–0:20)
 
 **C1 · 4s · ECU** · *PRANAVARSHA*
-- `extreme close-up of roaring orange funeral pyre flames, wood logs, sparks rising into a colourful dawn sky`
+- `extreme close-up, low angle: a Hindu funeral pyre of stacked logs with orange marigold garlands, roaring flames fill the frame, sparks and embers flying, blurred pink dawn sky behind`
+- ✅ *Done: chosen image saved as C1.png (3D test batch, image #4).*
 - Motion: the flames roar · SFX: crackling fire, distant wordless chanting
 - **ROHAN (V.O.)** EN: "They say you only die once." · HI: "कहते हैं, मौत एक बार आती है।"
 
@@ -312,7 +316,7 @@ memories are leaking into Rohan (B35b).
 ## B3 · The Funeral Pyre (5:35–6:50) · *PRANAVARSHA, dawn*
 
 **B16 · 5s · Establishing**
-- `cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, painted temple towers, floating temple islands in a pink and gold sky, a distant stone fortress`
+- `cremation ghat on a wide lotus-filled river at dawn in a vibrant Indian-mythology fantasy world, tall carved Hindu temple gopuram towers, floating rock islands with small Hindu temples in a pink and gold sky, a distant stone fortress`
 - SFX: river, birds, wordless low chanting *(keep the chanting wordless out of respect; don't use real funeral mantras)*
 
 **B17 · 4s · Medium**
@@ -379,7 +383,7 @@ memories are leaking into Rohan (B35b).
 - **BHOLA** EN: "You were dead a whole day! The fever took you!" · HI: "तू पूरा एक दिन मरा पड़ा था! बुख़ार ले गया था तुझे!"
 
 **B32 · 7s · Wide — the reveal**
-- `a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating temple islands with waterfalls, giant glowing lotus flowers on the river, painted temple towers, two pale moons in the pink-gold dawn`
+- `a boy seen from behind standing on a riverbank, looking up at a breathtaking vibrant fantasy sky: floating rock islands with small Hindu temples with waterfalls, giant glowing lotus flowers on the river, tall carved Hindu temple gopuram towers, two pale moons in the pink-gold dawn`
 - Motion: a slow crane up and pan across the sky · SFX: the music swells
 - **ROHAN (V.O.)** EN: "This… isn't Mumbai." · HI: "ये… मुंबई नहीं है।"
 
